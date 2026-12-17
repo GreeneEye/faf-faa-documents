@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-14T17:08:07Z",
+  "builtAt" : "2026-12-17T19:08:39Z",
   "documents" : [
     {
       "cancelled" : false,
@@ -3443,7 +3443,7 @@
       "cancelled" : false,
       "collection" : "ac",
       "id" : "ac.20-68",
-      "infoURL" : "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/22027",
+      "infoURL" : "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1046237",
       "number" : "AC 20-68",
       "series" : "20",
       "title" : "Recommended Radiation Safety Precautions for Ground Operation of Airborne Weather Radar"
@@ -7488,7 +7488,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 830001
+      "size" : 830001,
+      "text" : {
+        "sha256" : "8c2d9c77168e9c9be8ddc2f6fe8ca2341db60373b678b45f71fa4bed696bea7c",
+        "size" : 204800,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-1.1_C_text_8c2d9c77.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -7553,7 +7558,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 141581
+      "size" : 141581,
+      "text" : {
+        "sha256" : "6bf4cc55b3d7df401c597cf1fb838c5aa90e44623a3ba7186798129f1cc5f0af",
+        "size" : 98304,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-41_B_text_6bf4cc55.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -15927,21 +15937,21 @@
       "attachments" : [
 
       ],
-      "date" : "1980-08-08T00:00:00Z",
+      "date" : "2026-12-07T00:00:00Z",
       "documentID" : "ac.20-68",
-      "edition" : "B",
+      "edition" : "C",
       "files" : [
-        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-68B.pdf"
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-68C.pdf"
       ],
       "mirror" : [
         {
-          "sha256" : "d28c85d229888c39b895ac27e8c7bf5bc70bd49c54b4728827efd605be774906",
-          "size" : 2152493,
-          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-1/ac.20-68_B_1_d28c85d2.pdf"
+          "sha256" : "619d085658bc043b62505847a716ee8ba229758008d165b7238450c87566ee4c",
+          "size" : 1009307,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.20-68_C_1_619d0856.pdf"
         }
       ],
       "phase" : "inEffect",
-      "size" : 2152493
+      "size" : 1009307
     },
     {
       "attachments" : [
@@ -26350,9 +26360,9 @@
       "phase" : "inEffect",
       "size" : 273248888,
       "text" : {
-        "sha256" : "9960a89cfbe77d7feaa3343a8d0f1f9797ca926d9faeed359c0d1969de6f8708",
-        "size" : 2662400,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-3_C_text_9960a89c.sqlite"
+        "sha256" : "0ab0334780fbf3a4db1fb0ab0f50b072a0d1f176ef7a29f625e847c1501bd1a4",
+        "size" : 2285568,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-3_C_text_0ab03347.sqlite"
       }
     },
     {
@@ -26476,13 +26486,52 @@
   ],
   "formatVersion" : 1,
   "retired" : [
-
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.20-68_B_1_d28c85d2.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.36-1_H_1_3e5d35c0.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.36-1_H_2_9f5ef41a.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.43-18_noed_1_542e2833.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.43-18_noed_2_5f19f404.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.43-18_noed_3_d34b301b.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "ac.43-18_noed_4_3849dd33.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-17T19:08:39Z",
+      "name" : "hb.faa-h-8083-3_C_text_9960a89c.sqlite",
+      "release" : "handbooks"
+    }
   ],
   "sourcesReadAt" : {
-    "acList" : "2026-12-14T17:08:07Z",
-    "acs" : "2026-12-14T17:08:07Z",
-    "handbooks" : "2026-12-14T17:08:07Z",
-    "pts" : "2026-12-14T17:08:07Z"
+    "acList" : "2026-12-17T19:08:39Z",
+    "acs" : "2026-12-17T19:08:39Z",
+    "handbooks" : "2026-12-17T19:08:39Z",
+    "pts" : "2026-12-17T19:08:39Z"
   },
   "textFormat" : 1
 }
