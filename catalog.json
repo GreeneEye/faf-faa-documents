@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-17T19:08:39Z",
+  "builtAt" : "2026-12-18T07:25:30Z",
   "documents" : [
     {
       "cancelled" : false,
@@ -7467,6 +7467,48 @@
       "infoURL" : "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook",
       "number" : "FAA-H-8083-9",
       "title" : "Aviation Instructor’s Handbook"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "aim",
+      "id" : "aim.full",
+      "number" : "AIM",
+      "title" : "Aeronautical Information Manual — full PDF (FAA)"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "far",
+      "id" : "cfr.title14.vol1",
+      "number" : "Title 14",
+      "title" : "Code of Federal Regulations Title 14 — Volume 1"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "far",
+      "id" : "cfr.title14.vol2",
+      "number" : "Title 14",
+      "title" : "Code of Federal Regulations Title 14 — Volume 2"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "far",
+      "id" : "cfr.title14.vol3",
+      "number" : "Title 14",
+      "title" : "Code of Federal Regulations Title 14 — Volume 3"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "far",
+      "id" : "cfr.title14.vol4",
+      "number" : "Title 14",
+      "title" : "Code of Federal Regulations Title 14 — Volume 4"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "far",
+      "id" : "cfr.title14.vol5",
+      "number" : "Title 14",
+      "title" : "Code of Federal Regulations Title 14 — Volume 5"
     }
   ],
   "editions" : [
@@ -7490,9 +7532,9 @@
       "phase" : "inEffect",
       "size" : 830001,
       "text" : {
-        "sha256" : "8c2d9c77168e9c9be8ddc2f6fe8ca2341db60373b678b45f71fa4bed696bea7c",
+        "sha256" : "bb9e6bdc381fa3427cbb8c00c14e5df669f9563e8271c5f0bc286a2b803d79e3",
         "size" : 204800,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-1.1_C_text_8c2d9c77.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-1.1_C_text_bb9e6bdc.sqlite"
       }
     },
     {
@@ -7560,9 +7602,9 @@
       "phase" : "inEffect",
       "size" : 141581,
       "text" : {
-        "sha256" : "6bf4cc55b3d7df401c597cf1fb838c5aa90e44623a3ba7186798129f1cc5f0af",
+        "sha256" : "c3b3ad0e86d1956aee5c79dd5a135cb8fce390696cc6a1eda1880de14b7163d5",
         "size" : 98304,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-41_B_text_6bf4cc55.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-41_B_text_c3b3ad0e.sqlite"
       }
     },
     {
@@ -25723,6 +25765,126 @@
     },
     {
       "attachments" : [
+
+      ],
+      "date" : "2026-07-09T06:00:00Z",
+      "documentID" : "aim.full",
+      "edition" : "",
+      "files" : [
+        "https://www.faa.gov/air_traffic/publications/media/aim_basic_w_chg1_chg2_and_chg3_dtd_7_9_26_notice_to_airmen.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "87a4823e9d4298f9791510ebb37c39e63fa211165c7d2894e9d1cfc03143a6e9",
+          "size" : 40824857,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/aim.full_noed_1_87a4823e.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 40824857
+    },
+    {
+      "attachments" : [
+
+      ],
+      "date" : "2026-01-01T07:00:00Z",
+      "documentID" : "cfr.title14.vol1",
+      "edition" : "2026",
+      "files" : [
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "fe005decbd3710538a66af3dbb71edc627a1f9573dd5c6220bee8d44ef26e6c4",
+          "size" : 14029665,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/cfr.title14.vol1_2026_1_fe005dec.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 14029665
+    },
+    {
+      "attachments" : [
+
+      ],
+      "date" : "2026-01-01T07:00:00Z",
+      "documentID" : "cfr.title14.vol2",
+      "edition" : "2026",
+      "files" : [
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "76257447ad8719c5c153e68fb711030ae1ae3233115f31967d24d94ca9586284",
+          "size" : 24615532,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/cfr.title14.vol2_2026_1_76257447.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 24615532
+    },
+    {
+      "attachments" : [
+
+      ],
+      "date" : "2026-01-01T07:00:00Z",
+      "documentID" : "cfr.title14.vol3",
+      "edition" : "2026",
+      "files" : [
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol3/pdf/CFR-2026-title14-vol3.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "9dfdb4ae87f448431de6914510af575e7c3c5bc49606abd539f7a4dedd2d28ae",
+          "size" : 6243919,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/cfr.title14.vol3_2026_1_9dfdb4ae.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 6243919
+    },
+    {
+      "attachments" : [
+
+      ],
+      "date" : "2026-01-01T07:00:00Z",
+      "documentID" : "cfr.title14.vol4",
+      "edition" : "2026",
+      "files" : [
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol4/pdf/CFR-2026-title14-vol4.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "fc3aca7ae3217d4d5ddd4108242648c95f5b85f25a625b564a8d34be56d50f10",
+          "size" : 16870812,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/cfr.title14.vol4_2026_1_fc3aca7a.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 16870812
+    },
+    {
+      "attachments" : [
+
+      ],
+      "date" : "2026-01-01T07:00:00Z",
+      "documentID" : "cfr.title14.vol5",
+      "edition" : "2026",
+      "files" : [
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol5/pdf/CFR-2026-title14-vol5.pdf"
+      ],
+      "mirror" : [
+        {
+          "sha256" : "1958432f6cb8027031866602b55dbff2f69c85eae2456e32ca398e97c6091cc2",
+          "size" : 3055903,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/cfr.title14.vol5_2026_1_1958432f.pdf"
+        }
+      ],
+      "phase" : "inEffect",
+      "size" : 3055903
+    },
+    {
+      "attachments" : [
         {
           "mirror" : {
             "sha256" : "c212f795d07b1afd374b57b01f7daf8badb0a7c4da71c6ad9bf1ec27a790421e",
@@ -26358,12 +26520,7 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 273248888,
-      "text" : {
-        "sha256" : "0ab0334780fbf3a4db1fb0ab0f50b072a0d1f176ef7a29f625e847c1501bd1a4",
-        "size" : 2285568,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-3_C_text_0ab03347.sqlite"
-      }
+      "size" : 273248888
     },
     {
       "attachments" : [
@@ -26487,51 +26644,66 @@
   "formatVersion" : 1,
   "retired" : [
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.20-68_B_1_d28c85d2.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.36-1_H_1_3e5d35c0.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.36-1_H_2_9f5ef41a.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.43-18_noed_1_542e2833.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.43-18_noed_2_5f19f404.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.43-18_noed_3_d34b301b.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.43-18_noed_4_3849dd33.pdf",
       "release" : "ac-1"
     },
     {
-      "droppedAt" : "2026-12-17T19:08:39Z",
+      "droppedAt" : "2026-12-18T07:25:30Z",
+      "name" : "ac.00-1.1_C_text_8c2d9c77.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-18T07:25:30Z",
+      "name" : "ac.00-41_B_text_6bf4cc55.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-18T07:25:30Z",
+      "name" : "hb.faa-h-8083-3_C_text_0ab03347.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "hb.faa-h-8083-3_C_text_9960a89c.sqlite",
       "release" : "handbooks"
     }
   ],
   "sourcesReadAt" : {
-    "acList" : "2026-12-17T19:08:39Z",
-    "acs" : "2026-12-17T19:08:39Z",
-    "handbooks" : "2026-12-17T19:08:39Z",
-    "pts" : "2026-12-17T19:08:39Z"
+    "acList" : "2026-12-18T07:25:30Z",
+    "acs" : "2026-12-18T07:25:30Z",
+    "handbooks" : "2026-12-18T07:25:30Z",
+    "pts" : "2026-12-18T07:25:30Z"
   },
   "textFormat" : 1
 }
