@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-18T07:25:30Z",
+  "builtAt" : "2026-12-27T01:03:03Z",
   "documents" : [
     {
       "cancelled" : false,
@@ -2408,10 +2408,10 @@
       "cancelled" : false,
       "collection" : "ac",
       "id" : "ac.150_5370-10",
-      "infoURL" : "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1035128",
+      "infoURL" : "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1046256",
       "number" : "AC 150/5370-10",
       "series" : "150",
-      "title" : "Standard Specifications for Construction of Airports"
+      "title" : "Standard Specifications for Construction of Airfields"
     },
     {
       "cancelled" : false,
@@ -7470,13 +7470,6 @@
     },
     {
       "cancelled" : false,
-      "collection" : "aim",
-      "id" : "aim.full",
-      "number" : "AIM",
-      "title" : "Aeronautical Information Manual — full PDF (FAA)"
-    },
-    {
-      "cancelled" : false,
       "collection" : "far",
       "id" : "cfr.title14.vol1",
       "number" : "Title 14",
@@ -7532,9 +7525,9 @@
       "phase" : "inEffect",
       "size" : 830001,
       "text" : {
-        "sha256" : "bb9e6bdc381fa3427cbb8c00c14e5df669f9563e8271c5f0bc286a2b803d79e3",
+        "sha256" : "933e8b321b9210eec0c75d2c4039abcba3a212629728f29d70a896a55a51c55c",
         "size" : 204800,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-1.1_C_text_bb9e6bdc.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-1.1_C_text_933e8b32.sqlite"
       }
     },
     {
@@ -7577,9 +7570,9 @@
       "phase" : "inEffect",
       "size" : 979239,
       "text" : {
-        "sha256" : "d479ed9653834eb8dfc4f54e6da8fa786467ba0f8a1560997b1b164890b17328",
+        "sha256" : "999ba1aad29bd0018499e3b81096f912032506c91b6cbb0f9a2e998d75e26947",
         "size" : 180224,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-34_B_text_d479ed96.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-34_B_text_999ba1aa.sqlite"
       }
     },
     {
@@ -7602,9 +7595,9 @@
       "phase" : "inEffect",
       "size" : 141581,
       "text" : {
-        "sha256" : "c3b3ad0e86d1956aee5c79dd5a135cb8fce390696cc6a1eda1880de14b7163d5",
+        "sha256" : "49f01d868c2a0d3db963d78bc627514768add25a827c693f64fb1560d6710fce",
         "size" : 98304,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-41_B_text_c3b3ad0e.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-41_B_text_49f01d86.sqlite"
       }
     },
     {
@@ -7627,9 +7620,9 @@
       "phase" : "inEffect",
       "size" : 1900645,
       "text" : {
-        "sha256" : "f8397687d0900aa498f169fe007573e114cdc628c24d83f4e6c8593469bcaabf",
+        "sha256" : "100eac8df32e7eea6839baabbc658ea06b567b101c5c8152cdda5f8545d75054",
         "size" : 114688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-44_II_text_f8397687.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-44_II_text_100eac8d.sqlite"
       }
     },
     {
@@ -7652,9 +7645,9 @@
       "phase" : "inEffect",
       "size" : 510565,
       "text" : {
-        "sha256" : "e46d149af23cc13d572400d246742cfba5423201d840a47f309b9b6037c688cf",
+        "sha256" : "8a9ca5b235571b0797efa33abdbcdc390e5aaa3315a299db28419d9a96c7efcb",
         "size" : 110592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-46_F_text_e46d149a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-46_F_text_8a9ca5b2.sqlite"
       }
     },
     {
@@ -7683,9 +7676,9 @@
       "phase" : "inEffect",
       "size" : 634350,
       "text" : {
-        "sha256" : "41429019ea4efd4b1647cee90b6ee29f2fd186996fb513051b497a2f4ef7f14d",
+        "sha256" : "0e20f45d416047b34a93020cda6c63b89c20bfc1b7a4cf2525504336b30e1621",
         "size" : 221184,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-56_B_text_41429019.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-56_B_text_0e20f45d.sqlite"
       }
     },
     {
@@ -7708,9 +7701,9 @@
       "phase" : "inEffect",
       "size" : 420489,
       "text" : {
-        "sha256" : "4da548ca7f7467672bdf3424cab3725f943ec81c8a7d2837975b7166d28fdb73",
+        "sha256" : "f89e41a6cfd8aba3482cac9832afd0f96eb38fd1d7f10c4007891d5b6b3f8986",
         "size" : 208896,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-58_C_text_4da548ca.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-58_C_text_f89e41a6.sqlite"
       }
     },
     {
@@ -7753,9 +7746,9 @@
       "phase" : "inEffect",
       "size" : 577917,
       "text" : {
-        "sha256" : "4f6937fb6586c55cf7e4371fa24b92d4e8df10d1a3d6247a8a799749796e7a64",
+        "sha256" : "6df365f426c0b8a47c14dbd7975105d22d36dd5129e5d59f91030bd257e5416c",
         "size" : 172032,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-60_B_text_4f6937fb.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-60_B_text_6df365f4.sqlite"
       }
     },
     {
@@ -7778,9 +7771,9 @@
       "phase" : "inEffect",
       "size" : 470351,
       "text" : {
-        "sha256" : "a38ab4f21103c08b13e56da2327aa698a61f157cc4395c86093fde7bdcf3f0b8",
+        "sha256" : "6d4cf7f467974b793743ad72f13687c4614712dacfd1edea85e5a11d57499981",
         "size" : 114688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-61_noed_text_a38ab4f2.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-61_noed_text_6d4cf7f4.sqlite"
       }
     },
     {
@@ -7803,9 +7796,9 @@
       "phase" : "inEffect",
       "size" : 689535,
       "text" : {
-        "sha256" : "feb4ad300b766f731c507bb7e2e453da9ed31d2fda9699b6c5bdf228bb1238c7",
-        "size" : 245760,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-63_B_text_feb4ad30.sqlite"
+        "sha256" : "0873c56b9b589b6d313454b475ec32228419a06c5663386742d6e2d5d5e92c5b",
+        "size" : 237568,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-63_B_text_0873c56b.sqlite"
       }
     },
     {
@@ -7828,9 +7821,9 @@
       "phase" : "inEffect",
       "size" : 131310,
       "text" : {
-        "sha256" : "035fdbbe7f521b0d2b4cefd4665f1861e36f469da5c8a152db67bdd4a8fe4c40",
+        "sha256" : "f599489950df1ad3b91436045396b88981650a72182a491df6f3ae115b8c2737",
         "size" : 180224,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-64_noed_text_035fdbbe.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-64_noed_text_f5994899.sqlite"
       }
     },
     {
@@ -7859,9 +7852,9 @@
       "phase" : "inEffect",
       "size" : 892542,
       "text" : {
-        "sha256" : "c3a4b2d04ef01544c09022cee8b4d8d1876d0225dc4ab53c45b8afccad45e31a",
-        "size" : 237568,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-65_A_text_c3a4b2d0.sqlite"
+        "sha256" : "54c9104bfe3cfcf1c569286fcce8d55096a7d365a850766e9ff96dfdbe2cb5ec",
+        "size" : 167936,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-65_A_text_54c9104b.sqlite"
       }
     },
     {
@@ -7884,9 +7877,9 @@
       "phase" : "inEffect",
       "size" : 117661,
       "text" : {
-        "sha256" : "610b7626ef7d7b0a43d6c4416b85c3a84ff5f69c25956ab3c4751b8a651b0a5b",
+        "sha256" : "dd52b694ac33172bebdaa7d6775b644f930f312cc6d7f643add8421994712881",
         "size" : 102400,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-66_noed_text_610b7626.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-66_noed_text_dd52b694.sqlite"
       }
     },
     {
@@ -7909,9 +7902,9 @@
       "phase" : "inEffect",
       "size" : 244381,
       "text" : {
-        "sha256" : "49aa7df4667d5cadf02a628dec5133a95527b89c44f28045d81554603beda50f",
+        "sha256" : "7a3eb904187ae8e3f6888626904a8635e39e757ed2a295510e4fd99c45e53379",
         "size" : 139264,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-68_noed_text_49aa7df4.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-68_noed_text_7a3eb904.sqlite"
       }
     },
     {
@@ -7934,9 +7927,9 @@
       "phase" : "inEffect",
       "size" : 225629,
       "text" : {
-        "sha256" : "b72850469ed712c4e75e18f117a72debf8596c79e4da32e70aefee0ebf1e9593",
+        "sha256" : "d239eea4465aa8deda41a8c7d2814b2da91f86d6eba72f0f03c5062b0e27e08c",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-69_noed_text_b7285046.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-69_noed_text_d239eea4.sqlite"
       }
     },
     {
@@ -7959,9 +7952,9 @@
       "phase" : "inEffect",
       "size" : 311622,
       "text" : {
-        "sha256" : "e083db030509abb2b0c2e307f066a9b9c75e0ea453a9a2fb984086445873829d",
+        "sha256" : "528a3317ba1a1642e869fcabb9e312d9c063ff5b8aed2c0e7b9662b8dfa6ee74",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-70_noed_text_e083db03.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-70_noed_text_528a3317.sqlite"
       }
     },
     {
@@ -7984,9 +7977,9 @@
       "phase" : "inEffect",
       "size" : 396108,
       "text" : {
-        "sha256" : "bc926239a4c1ce0321a8bd8ab4f8fb60096b7d154f8891320e6eaa6115c0e684",
+        "sha256" : "ffc21d6da2056eacd1eff8b2c34a1c124b87b82928c7265fb4057d4f2e42f7ce",
         "size" : 118784,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-71_noed_text_bc926239.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-71_noed_text_ffc21d6d.sqlite"
       }
     },
     {
@@ -8009,9 +8002,9 @@
       "phase" : "inEffect",
       "size" : 642076,
       "text" : {
-        "sha256" : "855f89b0179ce8e40397f37b33e2d2e86313e3d78c49efed5859155aff4a5233",
+        "sha256" : "d5904646a263ee41f2e5c0b60384b56e0b70fbdae31e76e7a5d521d00866009c",
         "size" : 176128,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-72_noed_text_855f89b0.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-72_noed_text_d5904646.sqlite"
       }
     },
     {
@@ -8034,9 +8027,9 @@
       "phase" : "inEffect",
       "size" : 240606,
       "text" : {
-        "sha256" : "ddb4499128b7bd7c8d19fa387d9d7eb1a460b55db5fe1c0eeb061451bcac469f",
+        "sha256" : "4b2fdd63b2da6a7c00ab7899a7816d8e5df7efe0523571fc89c4bfedbeed61db",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-74_noed_text_ddb44991.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.00-74_noed_text_4b2fdd63.sqlite"
       }
     },
     {
@@ -8111,9 +8104,9 @@
       "phase" : "inEffect",
       "size" : 2032751,
       "text" : {
-        "sha256" : "369a4213b412b8bd689177892a72d31941c6517488189056d7c47c7d74d22789",
-        "size" : 425984,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.105-2_E_text_369a4213.sqlite"
+        "sha256" : "a7ef2d5b95e883a98a4692248a3a61f0f3c7bdb18e991c46e7823cb450ad9e7b",
+        "size" : 204800,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.105-2_E_text_a7ef2d5b.sqlite"
       }
     },
     {
@@ -8148,9 +8141,9 @@
       "phase" : "inEffect",
       "size" : 3186893,
       "text" : {
-        "sha256" : "77f9ea57889dd25444bee93bca63baee3a060efeda8f89daced166fb376c99c3",
-        "size" : 1531904,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.107-2_A_text_77f9ea57.sqlite"
+        "sha256" : "89e86c9b05b9d4056c76748134212e8f680b32a855123fd61f3532821e010c98",
+        "size" : 565248,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.107-2_A_text_89e86c9b.sqlite"
       }
     },
     {
@@ -13573,27 +13566,21 @@
       "attachments" : [
 
       ],
-      "date" : "2018-12-21T00:00:00Z",
+      "date" : "2026-12-18T00:00:00Z",
       "documentID" : "ac.150_5370-10",
-      "edition" : "H",
+      "edition" : "J",
       "files" : [
-        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150-5370-10H.pdf",
-        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/errata-sheet-150-5370-10H.pdf"
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150-5370-10J-construction.pdf"
       ],
       "mirror" : [
         {
-          "sha256" : "5b573a0979564a49bc052c2c84cc774218155b691e4511722aeb42969bededef",
-          "size" : 5192204,
-          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-1/ac.150_5370-10_H_1_5b573a09.pdf"
-        },
-        {
-          "sha256" : "c215a7d492c1ab8f6bd09bf7b5d9e2476e0d60de395fb0aee512c6bba7d94694",
-          "size" : 364020,
-          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-1/ac.150_5370-10_H_2_c215a7d4.pdf"
+          "sha256" : "d594e050ff73c683830a6d44350b587f7e6781fc1e599ecf00bc7c46355e07fa",
+          "size" : 4116001,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.150_5370-10_J_1_d594e050.pdf"
         }
       ],
       "phase" : "inEffect",
-      "size" : 5556224
+      "size" : 4116001
     },
     {
       "attachments" : [
@@ -13999,9 +13986,9 @@
       "phase" : "inEffect",
       "size" : 758817,
       "text" : {
-        "sha256" : "6ee77adc0eda3bcb96e03d5a4b8b4f5c92df45fc9ec48bab5e4a4182df6a714b",
+        "sha256" : "5a38eb907cab77347113895522f5b880deeb0a47780d449ffdf1ab248d307d2a",
         "size" : 339968,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.194-1_noed_text_6ee77adc.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.194-1_noed_text_5a38eb90.sqlite"
       }
     },
     {
@@ -14024,9 +14011,9 @@
       "phase" : "inEffect",
       "size" : 811073,
       "text" : {
-        "sha256" : "e82d4962b1cf21a1f55708cffba8be8144d7e536700bd688bd4a4bcef7501638",
+        "sha256" : "0469fb361b72dc1ef4e63e42009ba868c343e5e8e76827dabe9217f848501b8c",
         "size" : 356352,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.194-2_noed_text_e82d4962.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.194-2_noed_text_0469fb36.sqlite"
       }
     },
     {
@@ -22051,9 +22038,9 @@
       "phase" : "inEffect",
       "size" : 1030750,
       "text" : {
-        "sha256" : "648d96313b8b142370d554c4135f4816ed5fd929d9e47bff35171b9d494fc701",
-        "size" : 270336,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.60-28_B_text_648d9631.sqlite"
+        "sha256" : "bbd8df9cbb4ac5763222dcb98816f4dd645f279329a998181be7a8346fed0ddf",
+        "size" : 212992,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.60-28_B_text_bbd8df9c.sqlite"
       }
     },
     {
@@ -22082,9 +22069,9 @@
       "phase" : "inEffect",
       "size" : 1344499,
       "text" : {
-        "sha256" : "ea988279957cf2cbd2e1b3f6a78de7aaba8c4f47b7e0b5cfc84463ddfdfb8683",
-        "size" : 532480,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-107_B_text_ea988279.sqlite"
+        "sha256" : "80d9c978f416ba1ed8f65681c0d585a4898ee4c3c873754ebb34c1c4bb46dd36",
+        "size" : 307200,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-107_B_text_80d9c978.sqlite"
       }
     },
     {
@@ -22113,9 +22100,9 @@
       "phase" : "inEffect",
       "size" : 880207,
       "text" : {
-        "sha256" : "ac68bf7c15b5cb9b677141a7b7ffbca2ab1b2719ee9aad6624d1c1d4c4f8992e",
-        "size" : 311296,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-134_noed_text_ac68bf7c.sqlite"
+        "sha256" : "18ac8bf90752fba35aa3f3347d492c9d42bba04f917d54f721d02169434092a2",
+        "size" : 315392,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-134_noed_text_18ac8bf9.sqlite"
       }
     },
     {
@@ -22144,9 +22131,9 @@
       "phase" : "inEffect",
       "size" : 1068226,
       "text" : {
-        "sha256" : "04d0deaab085e97f89e027941c37b1be2e42930150303bf7723f9e58fe58b03f",
-        "size" : 401408,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-135_A_text_04d0deaa.sqlite"
+        "sha256" : "fda44c88e66ba18ff75e969cb17a5491fc6e10ef2e1c4438cd2124b344606ebd",
+        "size" : 405504,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-135_A_text_fda44c88.sqlite"
       }
     },
     {
@@ -22169,9 +22156,9 @@
       "phase" : "inEffect",
       "size" : 359756,
       "text" : {
-        "sha256" : "74d4f00bf0ec983168420a485283e5abe0c3468541fd43d8693c747dcf6ab6b1",
+        "sha256" : "c9162a9da0cd2825b8dc6be11278164de734a7c1dfcf6ea229c1cd93f91f261a",
         "size" : 278528,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-136_B_text_74d4f00b.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-136_B_text_c9162a9d.sqlite"
       }
     },
     {
@@ -22200,9 +22187,9 @@
       "phase" : "inEffect",
       "size" : 669642,
       "text" : {
-        "sha256" : "5fb6f5fc177a52bd51c65e85ec0dcedf05efe05013517d55a9e219700835778a",
-        "size" : 462848,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-137_B_text_5fb6f5fc.sqlite"
+        "sha256" : "3cff331a7e801251fb55a4b7064d0154d6674727caf546af5ba99434392dcfe3",
+        "size" : 282624,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-137_B_text_3cff331a.sqlite"
       }
     },
     {
@@ -22231,9 +22218,9 @@
       "phase" : "inEffect",
       "size" : 4126858,
       "text" : {
-        "sha256" : "9cf7d6dc82ae18020517dde6693b97550942964d07e52b56785bda80fa5baa8c",
-        "size" : 573440,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-138_A_text_9cf7d6dc.sqlite"
+        "sha256" : "0009bd9ea7671c00bee8f49569d2be40301801e23ec2b3031e5066ba9bd9376b",
+        "size" : 327680,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-138_A_text_0009bd9e.sqlite"
       }
     },
     {
@@ -22256,9 +22243,9 @@
       "phase" : "inEffect",
       "size" : 649750,
       "text" : {
-        "sha256" : "c3ff51d87b877599308cc892b9d418300c85f03054c6c88728e8367ba6e7e3a8",
+        "sha256" : "4d6af7401fd237ba56d3f9e5913370cd00efb0171d0d77009d2873ed73c8f7db",
         "size" : 196608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-139_noed_text_c3ff51d8.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-139_noed_text_4d6af740.sqlite"
       }
     },
     {
@@ -22281,9 +22268,9 @@
       "phase" : "inEffect",
       "size" : 153108,
       "text" : {
-        "sha256" : "7d0dab3fce6f912105915fcb68a0a26ecc47ac5d0e50a1b6b8e179e64633ac71",
+        "sha256" : "4e93bf7c88551c39b02a4bb4e3ebf14a3c6de6a0146f56f5d10510d468f6d2d8",
         "size" : 122880,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-140_A_text_7d0dab3f.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-140_A_text_4e93bf7c.sqlite"
       }
     },
     {
@@ -22306,9 +22293,9 @@
       "phase" : "inEffect",
       "size" : 970847,
       "text" : {
-        "sha256" : "aab872637e33e6ffbdb1e5e4ccd7ea2ec53c168c2330a652568559043fa979c3",
+        "sha256" : "1acdc519f2f66026a63b2f38c0324b0df1f6e4db76b665e88602e1dd5f12c7bd",
         "size" : 176128,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-141_noed_text_aab87263.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-141_noed_text_1acdc519.sqlite"
       }
     },
     {
@@ -22337,9 +22324,9 @@
       "phase" : "inEffect",
       "size" : 514437,
       "text" : {
-        "sha256" : "c9aaf7d2ce7e04d0398a9c8d21ca727ff55ca37c726f8a9a8bf8a7ebc790a28b",
-        "size" : 253952,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-142_noed_text_c9aaf7d2.sqlite"
+        "sha256" : "6ed98f3dad3da7c0671a3a1f940b7bd475cd1379819b719f2f4c6a414379dae7",
+        "size" : 176128,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-142_noed_text_6ed98f3d.sqlite"
       }
     },
     {
@@ -22368,9 +22355,9 @@
       "phase" : "inEffect",
       "size" : 974490,
       "text" : {
-        "sha256" : "30fb7539eae6605386eea2cbe3dd2acae99a429a8ce02428ace04ed2618bb5fb",
+        "sha256" : "1587f371f7b509b110827c2cdae94f12d6f8798eef81c06eaf80eebaa0218749",
         "size" : 331776,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-143_noed_text_30fb7539.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-143_noed_text_1587f371.sqlite"
       }
     },
     {
@@ -22393,9 +22380,9 @@
       "phase" : "inEffect",
       "size" : 533345,
       "text" : {
-        "sha256" : "1531f3f761c1b184fc33405f24f0c5622f6412a447c946e05c5e84f0a786b298",
-        "size" : 225280,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-144_noed_text_1531f3f7.sqlite"
+        "sha256" : "7bc61ec64e996dc4f6e927b2ba4ee582364142a7a4e5859a7a4db8acb48354c5",
+        "size" : 221184,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-144_noed_text_7bc61ec6.sqlite"
       }
     },
     {
@@ -22418,9 +22405,9 @@
       "phase" : "inEffect",
       "size" : 411024,
       "text" : {
-        "sha256" : "49aa05e6fe62f788a271d10d2191ed8052c8ec19ccd95a75ed081024621dbcac",
+        "sha256" : "686b68b8b32a00ed5c500b4bfee0052dba71eea06909ce67973d332c37cf9933",
         "size" : 221184,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-145_noed_text_49aa05e6.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-145_noed_text_686b68b8.sqlite"
       }
     },
     {
@@ -22443,9 +22430,9 @@
       "phase" : "inEffect",
       "size" : 580312,
       "text" : {
-        "sha256" : "a8093fc390b3ba33a6cfdc0af20a37c6e571ff7795dd9abb0d03c6ae0dfbc1d1",
+        "sha256" : "b06f17329c085502b4cc8bd95eec210674fe7291d489568379933b272b071133",
         "size" : 176128,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-146_noed_text_a8093fc3.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-146_noed_text_b06f1732.sqlite"
       }
     },
     {
@@ -22468,9 +22455,9 @@
       "phase" : "inEffect",
       "size" : 743328,
       "text" : {
-        "sha256" : "798f854ecf85b40430841db0d2760b5d4793f97dce9e99415738f070bed4015d",
+        "sha256" : "329b8dc7f982581e0bd3222c9702c22af35dcc0e37f1269dff7591292923974d",
         "size" : 405504,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-65_K_text_798f854e.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-65_K_text_329b8dc7.sqlite"
       }
     },
     {
@@ -22505,9 +22492,9 @@
       "phase" : "inEffect",
       "size" : 840302,
       "text" : {
-        "sha256" : "2d4e8fbfafe31d5d2440dd025135fc7bc03e599396c0cd7565b9d2f469a3fb90",
-        "size" : 352256,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-67_C_text_2d4e8fbf.sqlite"
+        "sha256" : "7523e89473cb4ebc9cf2b0355336865337d2dc48b1b1c77cfa22e0e8ca395bfc",
+        "size" : 356352,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-67_C_text_7523e894.sqlite"
       }
     },
     {
@@ -22530,9 +22517,9 @@
       "phase" : "inEffect",
       "size" : 629013,
       "text" : {
-        "sha256" : "222a02068f1d3cd327f28d7b31ad87adbab6259cbf45b22ff51de99b5c6b016f",
+        "sha256" : "92d7df5172f8750d0ce52479aa020d70b7b901a3a350ad7cd8f0ccafd6d5cbca",
         "size" : 413696,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-83_K_text_222a0206.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-83_K_text_92d7df51.sqlite"
       }
     },
     {
@@ -22555,9 +22542,9 @@
       "phase" : "inEffect",
       "size" : 401806,
       "text" : {
-        "sha256" : "3b5652b5e7291778a0a7c3002c0cd9e2d04774e3402ee10a4ee5c5bf7dd4d80a",
+        "sha256" : "4ad55b57b903d5a3426664a14e677e70cef1867ac4959fd8f99bd62a64d181e8",
         "size" : 118784,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-91_K_text_3b5652b5.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-91_K_text_4ad55b57.sqlite"
       }
     },
     {
@@ -22580,9 +22567,9 @@
       "phase" : "inEffect",
       "size" : 659577,
       "text" : {
-        "sha256" : "2760259c9ffa217fc7077331a70705597751903f6d4a06a93b721d45a12ea04f",
+        "sha256" : "69a5a50c4ca2a45c9a53464a44dc1cd982d78cb6edb8889e1286dd5a92db5db7",
         "size" : 307200,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-98_E_text_2760259c.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.61-98_E_text_69a5a50c.sqlite"
       }
     },
     {
@@ -22809,9 +22796,9 @@
       "phase" : "inEffect",
       "size" : 3546310,
       "text" : {
-        "sha256" : "131ac0f3b55af7b71fb66425bb1c8794497d1edf4b6273c490c36afcc1358001",
+        "sha256" : "cb20cc5ccda5f14e5232ca623069e5065dbd16d11c21e769f6b123e1f45e19cb",
         "size" : 196608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.68-1_A_text_131ac0f3.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.68-1_A_text_cb20cc5c.sqlite"
       }
     },
     {
@@ -22840,9 +22827,9 @@
       "phase" : "inEffect",
       "size" : 2889112,
       "text" : {
-        "sha256" : "163d12bfc4ab21335c85c08038c9d437389a2e10fab13f8ab07482dd3f98ec86",
-        "size" : 548864,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70-1_B_text_163d12bf.sqlite"
+        "sha256" : "a609ee6c17dbcbe357e0ba535934954f345303f4583595bc666c8cf8c481aab7",
+        "size" : 299008,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70-1_B_text_a609ee6c.sqlite"
       }
     },
     {
@@ -22865,9 +22852,9 @@
       "phase" : "inEffect",
       "size" : 126247,
       "text" : {
-        "sha256" : "215ae52c744b5bb2e51c43c1342d14fb2d28cfe4306c86824a7e07028d5a1325",
+        "sha256" : "a1d0f85d1ae1ef77bbeb38f122a8b8adb4e51efe2afee570463689917ed2d2c0",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70-2_B_text_215ae52c.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70-2_B_text_a1d0f85d.sqlite"
       }
     },
     {
@@ -22890,9 +22877,9 @@
       "phase" : "inEffect",
       "size" : 9179818,
       "text" : {
-        "sha256" : "5c6196014f6333441c92c3d77793825ff20c288302b3ca8dfc7ed09a997c0e99",
-        "size" : 499712,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70_7460-1_N_text_5c619601.sqlite"
+        "sha256" : "5a97104276a9a90a4b8231f47351fc23201099ef1c2833a1226a804b908528d6",
+        "size" : 487424,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.70_7460-1_N_text_5a971042.sqlite"
       }
     },
     {
@@ -22915,9 +22902,9 @@
       "phase" : "inEffect",
       "size" : 346503,
       "text" : {
-        "sha256" : "9c102c98554ed80bd5092e902aeb416dc21048751e452fc1d9a99ad9b8f7c22f",
+        "sha256" : "c07c20685a685356a8f3f3fbd8ad4d0af56d684e03244c49138ab8cca9b42b23",
         "size" : 114688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.89-1_noed_text_9c102c98.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.89-1_noed_text_c07c2068.sqlite"
       }
     },
     {
@@ -22960,9 +22947,9 @@
       "phase" : "inEffect",
       "size" : 394479,
       "text" : {
-        "sha256" : "83cc8ab87958b0d9cab908fc17c86f04652ab6da8a683b72c3813e8f3b7b3e97",
+        "sha256" : "9fb441ced85fd5bfb83fabe5ebcc8b7a3cc3be8431b7cc2053cd3e4d3582f931",
         "size" : 122880,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.89-3_noed_text_83cc8ab8.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.89-3_noed_text_9fb441ce.sqlite"
       }
     },
     {
@@ -22997,9 +22984,9 @@
       "phase" : "inEffect",
       "size" : 787504,
       "text" : {
-        "sha256" : "e210266f092dfd82d66dc701d6a1469b4147bb34ad34f553912d1f53d0cedb75",
-        "size" : 499712,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-100_A_text_e210266f.sqlite"
+        "sha256" : "fe19b2d850796655f922f120016b2a174eebae862dc9da8c6783762a66937f80",
+        "size" : 376832,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-100_A_text_fe19b2d8.sqlite"
       }
     },
     {
@@ -23028,9 +23015,9 @@
       "phase" : "inEffect",
       "size" : 1435701,
       "text" : {
-        "sha256" : "6cc55acee4c28a62d00cc035a1f8a552a726a0bb1b90a1f6d4c6b3f1ce40ace8",
+        "sha256" : "5e04aef0ef614a39d5708061eeb2e709bc7f1e317a3d3803c9c47e07c1434e52",
         "size" : 466944,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-101_A_text_6cc55ace.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-101_A_text_5e04aef0.sqlite"
       }
     },
     {
@@ -23053,9 +23040,9 @@
       "phase" : "inEffect",
       "size" : 69262,
       "text" : {
-        "sha256" : "75d8251ccf2f2391de96f9f9a138a00c0a4cec7a4192904f8b70f2ea35a3b1a3",
+        "sha256" : "f42614bf54cab49ff809265dab7d56b366907496fb1150a979ba876feb49c922",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-102_A_text_75d8251c.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-102_A_text_f42614bf.sqlite"
       }
     },
     {
@@ -23088,12 +23075,7 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 3331443,
-      "text" : {
-        "sha256" : "725dafd1437c140e95efdbeeace374031ab362b926684b73f0535a6978f75d1f",
-        "size" : 1871872,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-105_A_text_725dafd1.sqlite"
-      }
+      "size" : 3331443
     },
     {
       "attachments" : [
@@ -23115,9 +23097,9 @@
       "phase" : "inEffect",
       "size" : 1005699,
       "text" : {
-        "sha256" : "99bfd31082edbf545e1d012a46209b61f4a27c2323cb0b1752a78cc3b6606be0",
+        "sha256" : "2fdcac78520e48cf5f82018e6043e92b09ad643721e31402621596604c79393c",
         "size" : 253952,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-106_B_text_99bfd310.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-106_B_text_2fdcac78.sqlite"
       }
     },
     {
@@ -23146,9 +23128,9 @@
       "phase" : "inEffect",
       "size" : 1303421,
       "text" : {
-        "sha256" : "185ade94d18de483e7d52397ebf450b91d21108a355d4f4498a913ee9e1fee7e",
-        "size" : 241664,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-107_noed_text_185ade94.sqlite"
+        "sha256" : "3adcb66bf7fe5e3c23c2b7e0c60df85cde923a1a83e65095fa583ce0e7bdd19d",
+        "size" : 237568,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-107_noed_text_3adcb66b.sqlite"
       }
     },
     {
@@ -23183,9 +23165,9 @@
       "phase" : "inEffect",
       "size" : 652770,
       "text" : {
-        "sha256" : "4d2febfce97006e26bd51bed769207de4626150700298470b8c393244aec6431",
-        "size" : 245760,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-108_noed_text_4d2febfc.sqlite"
+        "sha256" : "c85a0558d28bec4f390325399be94360eebdfb2ad38e56f4301ed41a9a3a8888",
+        "size" : 188416,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-108_noed_text_c85a0558.sqlite"
       }
     },
     {
@@ -23208,9 +23190,9 @@
       "phase" : "inEffect",
       "size" : 888764,
       "text" : {
-        "sha256" : "6a975fdee06544e31db5149d89a33c7f19379563599d5dfc76425109286b9182",
+        "sha256" : "a8f9ee6931b0e2def292560f0bd86116edae2226ec1e7b9ae2f859b63b190575",
         "size" : 270336,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-109_A_text_6a975fde.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-109_A_text_a8f9ee69.sqlite"
       }
     },
     {
@@ -23233,9 +23215,9 @@
       "phase" : "inEffect",
       "size" : 588910,
       "text" : {
-        "sha256" : "fb92416a4879bb24011709c42c26302fe8cdd9d2bcf449085915ba84934f0980",
+        "sha256" : "f0b828ca634a7d99b7d270baa9bc6dc9292971e537007a8d2de10daf9c96d1eb",
         "size" : 151552,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-110_C_text_fb92416a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-110_C_text_f0b828ca.sqlite"
       }
     },
     {
@@ -23258,9 +23240,9 @@
       "phase" : "inEffect",
       "size" : 625564,
       "text" : {
-        "sha256" : "b81301840c06fae904edea21e6aaf5479aaa801707ba80cfc2b134a94d0bc014",
-        "size" : 204800,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-113_C_text_b8130184.sqlite"
+        "sha256" : "c7ff8bedfd3800b484ebf6719532f62c49b26efb0ca83ae94f0a197ea6f9f8b8",
+        "size" : 192512,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-113_C_text_c7ff8bed.sqlite"
       }
     },
     {
@@ -23283,9 +23265,9 @@
       "phase" : "inEffect",
       "size" : 1891730,
       "text" : {
-        "sha256" : "d5bb32cd003e7be18dbf30ab7f8efe0602fe28199e395f8f87c660ce052a0de8",
-        "size" : 479232,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-114_C_text_d5bb32cd.sqlite"
+        "sha256" : "d732848593d509866910b60088c8c53d74afb7bf596edf372c12c1dc88182b2a",
+        "size" : 425984,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-114_C_text_d7328485.sqlite"
       }
     },
     {
@@ -23308,9 +23290,9 @@
       "phase" : "inEffect",
       "size" : 257881,
       "text" : {
-        "sha256" : "f8d488902b7148bda1a420297371c9db0f1c09ea6152f0ec6da96633a87e77e8",
+        "sha256" : "39210afa7812cf473df394e7797b67caf48afad2e624d93d1b39a6f213292d1a",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-115_noed_text_f8d48890.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-115_noed_text_39210afa.sqlite"
       }
     },
     {
@@ -23333,9 +23315,9 @@
       "phase" : "inEffect",
       "size" : 1197536,
       "text" : {
-        "sha256" : "0c50378f34d8ecf7a6891d5e475ffc8a2e277587b9d68132942c578694021388",
+        "sha256" : "904d2eb9fa348d040711104eb48c265e8dc955af23360de8e9c1233e080b6cc0",
         "size" : 167936,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-116_noed_text_0c50378f.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-116_noed_text_904d2eb9.sqlite"
       }
     },
     {
@@ -23384,9 +23366,9 @@
       "phase" : "inEffect",
       "size" : 1143464,
       "text" : {
-        "sha256" : "e71afb8a9bf0135f2d01230d08a36dbdb3a590ef267b75257903318aa8621b9d",
+        "sha256" : "03808a06d5bea12a881c64c84c3eedf7ac96b221c2b7192821e68cbefc19cefb",
         "size" : 430080,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-120_noed_text_e71afb8a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-120_noed_text_03808a06.sqlite"
       }
     },
     {
@@ -23409,9 +23391,9 @@
       "phase" : "inEffect",
       "size" : 3094327,
       "text" : {
-        "sha256" : "3d2803a1f5a076343880b92cfe77334e73c2cae051f1802bb3bd62096a31a3f3",
-        "size" : 229376,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-23_H_text_3d2803a1.sqlite"
+        "sha256" : "c9ee23878dab92135c963cfe1deeac243d3eab2ea35ea1bb6e6f96117b833cd6",
+        "size" : 225280,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-23_H_text_c9ee2387.sqlite"
       }
     },
     {
@@ -23434,9 +23416,9 @@
       "phase" : "inEffect",
       "size" : 594791,
       "text" : {
-        "sha256" : "f5a593b25dbdab0fc7508ce7439e235d2e458d7cbd71502d06fd40f5f52e0e0b",
+        "sha256" : "98dfbd8de47d46881b38426b78722efbe5fd4dbff1c91dcc29b0913612db5a5c",
         "size" : 184320,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-48_E_text_f5a593b2.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-48_E_text_98dfbd8d.sqlite"
       }
     },
     {
@@ -23479,9 +23461,9 @@
       "phase" : "inEffect",
       "size" : 1970280,
       "text" : {
-        "sha256" : "89357a9217b8b260888100ef6a578cdc52cc1d7edb506e256e5eca9f9574c5de",
+        "sha256" : "1ef7bfff628bacbd70b9af8e09dbb49807c009a1d6abd9fa6e065f20bd9035a8",
         "size" : 221184,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-66_C_text_89357a92.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-66_C_text_1ef7bfff.sqlite"
       }
     },
     {
@@ -23536,9 +23518,9 @@
       "phase" : "inEffect",
       "size" : 5827273,
       "text" : {
-        "sha256" : "753b8965be1f7e4e3757e619081ade4d6fcd7833cdcbc5ac4df3de12a3483aab",
-        "size" : 970752,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-80_C_text_753b8965.sqlite"
+        "sha256" : "cfe3e20c4f195118158c4228d3e29ca7cd83bf96b464d5f93deb720e583dd17f",
+        "size" : 679936,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-80_C_text_cfe3e20c.sqlite"
       }
     },
     {
@@ -23561,9 +23543,9 @@
       "phase" : "inEffect",
       "size" : 1521853,
       "text" : {
-        "sha256" : "f7bfff21746bc3c5e3cbf14e412454541799e823fad23b502159ef2a75393a7e",
-        "size" : 634880,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-89_C_text_f7bfff21.sqlite"
+        "sha256" : "a75ca463cc3a468a11ae0afc3a1e5b789098771b242a0361be0c8b4b2b96639a",
+        "size" : 638976,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-89_C_text_a75ca463.sqlite"
       }
     },
     {
@@ -23584,7 +23566,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 37262
+      "size" : 37262,
+      "text" : {
+        "sha256" : "95ffa4e945d6d96848705285b71968990f78698aed5818f23e59462c713897ff",
+        "size" : 98304,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-91_K_text_95ffa4e9.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -23606,9 +23593,9 @@
       "phase" : "inEffect",
       "size" : 408148,
       "text" : {
-        "sha256" : "2e4f8ed79961ba1aa2fd68f63f7659cd92b4868c3735cb161dcaa0cb12aa4764",
+        "sha256" : "12645da6a72805f48695c508f3506996ea699e2c790b14f2ec6c33486422c141",
         "size" : 110592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-93_B_text_2e4f8ed7.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-93_B_text_12645da6.sqlite"
       }
     },
     {
@@ -23651,9 +23638,9 @@
       "phase" : "inEffect",
       "size" : 318725,
       "text" : {
-        "sha256" : "5b72f9a77445052a9756e45c068571d45f3edc7f546667322225f0f7bd33e744",
+        "sha256" : "1f52930f56ed52e0b3e4821846c622bf718d41a057dcd9f755844c41f1abe650",
         "size" : 217088,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-96_A_text_5b72f9a7.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-96_A_text_1f52930f.sqlite"
       }
     },
     {
@@ -23676,9 +23663,9 @@
       "phase" : "inEffect",
       "size" : 81977,
       "text" : {
-        "sha256" : "2321a154fd9e1623e141291c9de22c888a20153fffef8422b76f63d1e5122d81",
+        "sha256" : "11e69d1973ace3490abbe8d91528bb24261eb5d02e367523b55e20030def3df3",
         "size" : 110592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-99_noed_text_2321a154.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.90-99_noed_text_11e69d19.sqlite"
       }
     },
     {
@@ -23701,9 +23688,9 @@
       "phase" : "inEffect",
       "size" : 483630,
       "text" : {
-        "sha256" : "26ecc04358fe4f9ebf90b60a9e20b3a11ad4ff058725e13755078d83e1a9c19d",
+        "sha256" : "465800f0ef955d41440e8e194e0e653d3c02f0b21b96d44eb02af2a35241e51c",
         "size" : 102400,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-26_A_text_26ecc043.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-26_A_text_465800f0.sqlite"
       }
     },
     {
@@ -23732,9 +23719,9 @@
       "phase" : "inEffect",
       "size" : 7139057,
       "text" : {
-        "sha256" : "3d5c068eee9c670137200d54f3077c9d76a55da3d98f07be462087a172709233",
+        "sha256" : "4ac554a8d10ae4028f660cf4790bf95398fb1167bc7a6a592607d051add456c0",
         "size" : 208896,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-32_B_text_3d5c068e.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-32_B_text_4ac554a8.sqlite"
       }
     },
     {
@@ -23797,9 +23784,9 @@
       "phase" : "inEffect",
       "size" : 148924,
       "text" : {
-        "sha256" : "a7f3300b0f916ed724c1774e1b0927f8a4c59170171e6fa011bbe2a2f560e03c",
+        "sha256" : "62167e57e8cfc6c84c9e4bbfd430154e9959cd60d5e67d6ac0d31d3ee4f9ac24",
         "size" : 118784,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-37_B_text_a7f3300b.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-37_B_text_62167e57.sqlite"
       }
     },
     {
@@ -23828,9 +23815,9 @@
       "phase" : "inEffect",
       "size" : 743993,
       "text" : {
-        "sha256" : "1cb1d644296b091d9a2140206804516fc3483b9f8297bfe7a9b0fd317c3af998",
+        "sha256" : "dca2c363599e31f8d577e5ef3d2c04cf5a2cf13bee6bb94cbd1f851a45a53aaf",
         "size" : 208896,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-44_A_text_1cb1d644.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-44_A_text_dca2c363.sqlite"
       }
     },
     {
@@ -23919,9 +23906,9 @@
       "phase" : "inEffect",
       "size" : 769821,
       "text" : {
-        "sha256" : "7c5a52994abfa881cd07f15edb7a9b42eb5542f8160a1280f7a660ad1eb80cbf",
+        "sha256" : "31689e02ec3a7e94d56497df3d5e28dcb47a5d5f3baf305b41ba6669fc99fbfa",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-55_A_text_7c5a5299.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-55_A_text_31689e02.sqlite"
       }
     },
     {
@@ -23950,9 +23937,9 @@
       "phase" : "inEffect",
       "size" : 122947,
       "text" : {
-        "sha256" : "d1057d7c89418ac07943bdf0e9c6287adbcfd1106a46176cbfc9e213be4e8266",
+        "sha256" : "f8025399f6a03e4de8b1a05aba1362c37fb6d528fa1229f586bfec2954b0c560",
         "size" : 212992,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-56_B_text_d1057d7c.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-56_B_text_f8025399.sqlite"
       }
     },
     {
@@ -23975,9 +23962,9 @@
       "phase" : "inEffect",
       "size" : 546690,
       "text" : {
-        "sha256" : "5ebed62c6a1668ee8f733198cc7168d033707cf47afdda45c4c0f3341b39b577",
+        "sha256" : "f07dccd13edec13e9d45ff274d51d2df720ba174b7de78d6c5033a8e75009786",
         "size" : 196608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-57_D_text_5ebed62c.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-57_D_text_f07dccd1.sqlite"
       }
     },
     {
@@ -24032,9 +24019,9 @@
       "phase" : "inEffect",
       "size" : 836565,
       "text" : {
-        "sha256" : "324d1b62d69afe7a0c728a0a29084cdeaff5a117e4b6cd6bc4ae814dd445ec4d",
-        "size" : 212992,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-59_A_text_324d1b62.sqlite"
+        "sha256" : "22d21e502d25e2ae100a1cac3ff455b83c4a278dd1f13bf3034a2656b945718d",
+        "size" : 176128,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-59_A_text_22d21e50.sqlite"
       }
     },
     {
@@ -24097,9 +24084,9 @@
       "phase" : "inEffect",
       "size" : 279784,
       "text" : {
-        "sha256" : "73e217bc6a872b01363e36a4a06a372e4d91c67da050ceea811275fda21c7716",
+        "sha256" : "98094ff7b378a100937dab66af9f23bb34067d565a21b411762da09c0b8f17a4",
         "size" : 147456,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-63_D_text_73e217bc.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-63_D_text_98094ff7.sqlite"
       }
     },
     {
@@ -24162,9 +24149,9 @@
       "phase" : "inEffect",
       "size" : 2651348,
       "text" : {
-        "sha256" : "6dc494b42738430470df2c4a1112c7076eebda4782ed139e86f24a1e0b974a27",
+        "sha256" : "e1ff46dfbbcc215a97de41310ea676998cf9ef4eb9194bad67d00c7bca303358",
         "size" : 372736,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-67_A_text_6dc494b4.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-67_A_text_e1ff46df.sqlite"
       }
     },
     {
@@ -24193,9 +24180,9 @@
       "phase" : "inEffect",
       "size" : 609608,
       "text" : {
-        "sha256" : "cab8f04a47d0725cf962d396eee3df0cf4902048f5ccb08f34583dd03e67943a",
-        "size" : 249856,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-69_A_text_cab8f04a.sqlite"
+        "sha256" : "e27103d246bc50dd821d8b911da9edce16e347c8a61247569b7ac3e8ef4ff7bf",
+        "size" : 245760,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-69_A_text_e27103d2.sqlite"
       }
     },
     {
@@ -24224,9 +24211,9 @@
       "phase" : "inEffect",
       "size" : 5775860,
       "text" : {
-        "sha256" : "e5d0e62b6836cc9d0ed0753c1096ce3513b2fe65699bf700131b1292a29c197a",
-        "size" : 1413120,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-70_D_text_e5d0e62b.sqlite"
+        "sha256" : "932ca867a7bca8c3b0cd1cb5b1a2e3a074a3ce3105f0a19f2aa7d38f29b3ba4f",
+        "size" : 708608,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-70_D_text_932ca867.sqlite"
       }
     },
     {
@@ -24275,9 +24262,9 @@
       "phase" : "inEffect",
       "size" : 473085,
       "text" : {
-        "sha256" : "77337b7818026e8ee0a18beed75685705b2eb9a4f8d137bd1d178228684f688a",
+        "sha256" : "b011d15b1e420bb07321eabb19e2e318f69fef4d7d34e1717592df52d64480d2",
         "size" : 110592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-72_noed_text_77337b78.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-72_noed_text_b011d15b.sqlite"
       }
     },
     {
@@ -24306,9 +24293,9 @@
       "phase" : "inEffect",
       "size" : 846758,
       "text" : {
-        "sha256" : "78989e89607e9ba94b6fc08b334dcf6c41da07bde5471dee3ad66fcf66402181",
-        "size" : 237568,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-73_B_text_78989e89.sqlite"
+        "sha256" : "ad8de55f368f49d64af81b371407a6ab61660bf46a324cfd978e7ef3a64e095f",
+        "size" : 163840,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-73_B_text_ad8de55f.sqlite"
       }
     },
     {
@@ -24331,9 +24318,9 @@
       "phase" : "inEffect",
       "size" : 1105674,
       "text" : {
-        "sha256" : "e62cd963af3c6e12b4adf3432b3a22a6819a3538f86623b68b0a237aad4512a8",
+        "sha256" : "20fdca995fc234858787fb08ad0249d0a35058708ca9ad2ca328390d8a425e96",
         "size" : 331776,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-74_B_text_e62cd963.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-74_B_text_20fdca99.sqlite"
       }
     },
     {
@@ -24356,9 +24343,9 @@
       "phase" : "inEffect",
       "size" : 129682,
       "text" : {
-        "sha256" : "bb159ee8df838376b204628accc4904b3cb87280349beff2af33f74a60a8f5c0",
+        "sha256" : "610701f507f5b732ec2a8bf5427af21bf3b21b47e96b31edb261924ef937e6aa",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-75_noed_text_bb159ee8.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-75_noed_text_610701f5.sqlite"
       }
     },
     {
@@ -24381,9 +24368,9 @@
       "phase" : "inEffect",
       "size" : 189353,
       "text" : {
-        "sha256" : "723d5d1fdcef89dc4427f25a2e6952c83ec01179c2f6f01c08e1771479359a3f",
+        "sha256" : "ee66ade7ac8050455276564b190e1c0f6b9076500297c22b985dfa1cf4e18f39",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-76_A_text_723d5d1f.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-76_A_text_ee66ade7.sqlite"
       }
     },
     {
@@ -24406,9 +24393,9 @@
       "phase" : "inEffect",
       "size" : 1026863,
       "text" : {
-        "sha256" : "f3550a4813363c71f41b4dba3dc6e65e0da96af8f9756ffbea2e4403e6a6bf6e",
+        "sha256" : "2b55fbd8c132b4615aa5e84c127e0042b4bc585896023f8877e79c607a5abbd0",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-77_noed_text_f3550a48.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-77_noed_text_2b55fbd8.sqlite"
       }
     },
     {
@@ -24431,9 +24418,9 @@
       "phase" : "inEffect",
       "size" : 323883,
       "text" : {
-        "sha256" : "108d9c26ae278074eef371806efecc49607b5bb7bfeb5272a5dc258e00acad67",
+        "sha256" : "7a2bd6338cb73cc79204edb94e57107a5e931ce4ac2c5e1ad37e8b927c34658a",
         "size" : 106496,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-78_A_text_108d9c26.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-78_A_text_7a2bd633.sqlite"
       }
     },
     {
@@ -24456,9 +24443,9 @@
       "phase" : "inEffect",
       "size" : 1446918,
       "text" : {
-        "sha256" : "84e2be59a3311f8ad0c515128850d232825fcfad213649652f152c5bf92d8f30",
+        "sha256" : "3d08805b6d4178d3d315415e47c44109edda69724a2e89c414148b9344b91edc",
         "size" : 270336,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-79_B_text_84e2be59.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-79_B_text_3d08805b.sqlite"
       }
     },
     {
@@ -24481,9 +24468,9 @@
       "phase" : "inEffect",
       "size" : 53296,
       "text" : {
-        "sha256" : "2985463c13a1b4a24b75e8d02a2a9c56ab831c6a12e81f71bff9afbe70e7e09a",
-        "size" : 98304,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-80_noed_text_2985463c.sqlite"
+        "sha256" : "8355ae356597a16d02dc6d6d741bed735ad57a4e0c06fb42243e78dd411bb587",
+        "size" : 102400,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-80_noed_text_8355ae35.sqlite"
       }
     },
     {
@@ -24506,9 +24493,9 @@
       "phase" : "inEffect",
       "size" : 52637,
       "text" : {
-        "sha256" : "a28ebe59b86c7b2d8dbf2ff37ae467add4a429ae33d4ae1e0dfd5ebbf704d569",
+        "sha256" : "61579668b6a5ff76bfdcff288816918c59b89e032f9a9cafde02d395437f4814",
         "size" : 102400,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-81_noed_text_a28ebe59.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-81_noed_text_61579668.sqlite"
       }
     },
     {
@@ -24543,9 +24530,9 @@
       "phase" : "inEffect",
       "size" : 1461509,
       "text" : {
-        "sha256" : "0c1a8437ae11fec64e2edae06694ecd29b984c3eb04d152303ee18f8e609799c",
-        "size" : 552960,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-82_A_text_0c1a8437.sqlite"
+        "sha256" : "949b7d65e468615118a7ebe9b253ad5a6b2f571ee4caba68f8daf42a6741a193",
+        "size" : 294912,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-82_A_text_949b7d65.sqlite"
       }
     },
     {
@@ -24568,9 +24555,9 @@
       "phase" : "inEffect",
       "size" : 379932,
       "text" : {
-        "sha256" : "34f9b46615754dabbd9d0bcf841339c9d35f2e6e7a52512bd218e7c93db093b2",
-        "size" : 307200,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-84_noed_text_34f9b466.sqlite"
+        "sha256" : "ee95dc58259c489020d077e0d24ca7c4b6b4d4624b7fc4b9ecf84a625b84ecd3",
+        "size" : 315392,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-84_noed_text_ee95dc58.sqlite"
       }
     },
     {
@@ -24599,9 +24586,9 @@
       "phase" : "inEffect",
       "size" : 2268019,
       "text" : {
-        "sha256" : "97e23389839681102629ce4cf31bde0c4843ad9d1e4ead14e6aa1d6a89595df6",
-        "size" : 737280,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-85_B_text_97e23389.sqlite"
+        "sha256" : "bc56953b19c05a3ee79c842b73706809bc01a8b94028a25a311e0abeba18a76a",
+        "size" : 417792,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-85_B_text_bc56953b.sqlite"
       }
     },
     {
@@ -24644,9 +24631,9 @@
       "phase" : "inEffect",
       "size" : 167647,
       "text" : {
-        "sha256" : "3895ae80713422b14391e071fa879dd4b4f23ba80965c22872bf3d48a3b32b71",
+        "sha256" : "418d3943a53fdf1db3126aa35999c1e45de3f960cdeae17126a4fa1ff4551639",
         "size" : 114688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-87_noed_text_3895ae80.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-87_noed_text_418d3943.sqlite"
       }
     },
     {
@@ -24669,9 +24656,9 @@
       "phase" : "inEffect",
       "size" : 253173,
       "text" : {
-        "sha256" : "48728988acacc5dadd1be9150535e8ca7a4efe959e73e0b36d6adc8b65f231fb",
+        "sha256" : "222cc22bcb44d74af41b77cf3e37ff95f6400a153c4d9e753d03b72114c43758",
         "size" : 180224,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-88_noed_text_48728988.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-88_noed_text_222cc22b.sqlite"
       }
     },
     {
@@ -24694,9 +24681,9 @@
       "phase" : "inEffect",
       "size" : 14740076,
       "text" : {
-        "sha256" : "0e7fd63336744a1e21084422a5374c0b64f5aa5634fe8170b76a025e9fd4890d",
-        "size" : 303104,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-89_noed_text_0e7fd633.sqlite"
+        "sha256" : "69f56cec6f7a9f8d4a518aa79d259b6ee40fb374678c5487b5c0b415650831f6",
+        "size" : 299008,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-89_noed_text_69f56cec.sqlite"
       }
     },
     {
@@ -24725,9 +24712,9 @@
       "phase" : "inEffect",
       "size" : 600485,
       "text" : {
-        "sha256" : "fefd642565ece94227c0ca13677da8f56af8783b685def8f721edfbbb66dcde2",
-        "size" : 253952,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-90_noed_text_fefd6425.sqlite"
+        "sha256" : "05e33aab3e188ea3a1037110afae206d9bfd9a813cce99ec36e37e3a1654fe3c",
+        "size" : 159744,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-90_noed_text_05e33aab.sqlite"
       }
     },
     {
@@ -24750,9 +24737,9 @@
       "phase" : "inEffect",
       "size" : 181606,
       "text" : {
-        "sha256" : "0cee7d4a4084c9474c02baa6e7341ca915169245e8a28a4ec36e950b91120541",
+        "sha256" : "36cbdd9822107716b16ffe3f370cc9c5828b0942ed8b686d39c6268971094e06",
         "size" : 163840,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-91_noed_text_0cee7d4a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-91_noed_text_36cbdd98.sqlite"
       }
     },
     {
@@ -24781,9 +24768,9 @@
       "phase" : "inEffect",
       "size" : 1103873,
       "text" : {
-        "sha256" : "7d54e577fbc9ceb9fe0631466d657820ca2959ef8e71cd0ba540a4c847150bcd",
-        "size" : 286720,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-92_noed_text_7d54e577.sqlite"
+        "sha256" : "cd9bafdb460a36e5ac736a559df08c676ba50def803a6bdd00655e7c62cc7f31",
+        "size" : 192512,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-92_noed_text_cd9bafdb.sqlite"
       }
     },
     {
@@ -24812,9 +24799,9 @@
       "phase" : "inEffect",
       "size" : 1962845,
       "text" : {
-        "sha256" : "3be8712786de40a0087136add88c4894dddaaa4c0a3bda39cb6251dcbda91f28",
-        "size" : 249856,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-94_noed_text_3be87127.sqlite"
+        "sha256" : "8b573a00be256c7799785f041ab5108bc436a460221c14463d763689c7a9f3c1",
+        "size" : 172032,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91-94_noed_text_8b573a00.sqlite"
       }
     },
     {
@@ -24843,9 +24830,9 @@
       "phase" : "inEffect",
       "size" : 402329,
       "text" : {
-        "sha256" : "82e178926f6a0d87e576d74187f03868c50087775a04418d6edf7516cf077bfe",
-        "size" : 221184,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91.21-1_D_text_82e17892.sqlite"
+        "sha256" : "51a95672d41f925cf58f8fb6b464811ae14b9f6b75904947d28398df1d691df2",
+        "size" : 143360,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.91.21-1_D_text_51a95672.sqlite"
       }
     },
     {
@@ -24908,9 +24895,9 @@
       "phase" : "inEffect",
       "size" : 81453,
       "text" : {
-        "sha256" : "dfbde05d1a59d8038d548066f89ae0b020c08b201c07c20713038cd03dd2db71",
+        "sha256" : "984e81c1d3feb33436c75d2dc7e4a6c4d081944f74e70ea4b72acc611d66f351",
         "size" : 98304,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.99-1_E_text_dfbde05d.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/ac-2/ac.99-1_E_text_984e81c1.sqlite"
       }
     },
     {
@@ -24933,9 +24920,9 @@
       "phase" : "inEffect",
       "size" : 405169,
       "text" : {
-        "sha256" : "7a733bbd4dd3bdbdc8cd2d9c10c4764f12547c70167eb728cd90c09d6d57a45e",
-        "size" : 299008,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-15_B_text_7a733bbd.sqlite"
+        "sha256" : "85b42f5510127d3b4c3f36d4d698238ecee52e1559f24791a61d7285cb0f8b2d",
+        "size" : 294912,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-15_B_text_85b42f55.sqlite"
       }
     },
     {
@@ -24958,9 +24945,9 @@
       "phase" : "inEffect",
       "size" : 360062,
       "text" : {
-        "sha256" : "05a2eef7b072cd9e55eaf288683ff4b4655de5ca33c561a2c105a7617757fe04",
+        "sha256" : "8a60e3be5e69a3e5996e6e49c7e2d36acbd703ce6582892ca6abd2b0fa5c8d97",
         "size" : 319488,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-16_C_text_05a2eef7.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-16_C_text_8a60e3be.sqlite"
       }
     },
     {
@@ -24983,9 +24970,9 @@
       "phase" : "inEffect",
       "size" : 363486,
       "text" : {
-        "sha256" : "46eaf0c2725fd6a98a6b95c0e14cdd58b69f069ce532d0eb8e4e631f44448786",
-        "size" : 446464,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-17_A_text_46eaf0c2.sqlite"
+        "sha256" : "b6d8c44d2aa98288809ae58112348393972435f9839565d1ee064265eefcffbc",
+        "size" : 442368,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-17_A_text_b6d8c44d.sqlite"
       }
     },
     {
@@ -25008,9 +24995,9 @@
       "phase" : "inEffect",
       "size" : 529612,
       "text" : {
-        "sha256" : "dc937b05c573dab58076e9a45220d36d437028414b9aa23ea11b1491a97ed818",
-        "size" : 524288,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-18_A_text_dc937b05.sqlite"
+        "sha256" : "de4c4b2a72481f1b590ef52680308c41a4d23216c6540f4ea87a2861a5a795e4",
+        "size" : 520192,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-18_A_text_de4c4b2a.sqlite"
       }
     },
     {
@@ -25033,9 +25020,9 @@
       "phase" : "inEffect",
       "size" : 437567,
       "text" : {
-        "sha256" : "ff8c4b87004635fb32bca6452eee9b5678e5b8bd13d43909f24c8ddd2b9a4827",
-        "size" : 331776,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-20_A_text_ff8c4b87.sqlite"
+        "sha256" : "860567da1ade1193b719f5b994bea1633e6807953d41e0f609d2ff85cd206312",
+        "size" : 335872,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-20_A_text_860567da.sqlite"
       }
     },
     {
@@ -25058,9 +25045,9 @@
       "phase" : "inEffect",
       "size" : 370301,
       "text" : {
-        "sha256" : "b0717d9d4ddcec96bd83f1dd09ce4b4024970a96bd84e6664b647507bd2d2a49",
-        "size" : 315392,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-22_A_text_b0717d9d.sqlite"
+        "sha256" : "ed0810d57ef1ad869031bf8a5156f3799758d2875a4497117a4bc714bcd3383f",
+        "size" : 311296,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-22_A_text_ed0810d5.sqlite"
       }
     },
     {
@@ -25083,9 +25070,9 @@
       "phase" : "inEffect",
       "size" : 389003,
       "text" : {
-        "sha256" : "ecb89ae98a219f6aa013f89e4a4e6c15b303b79bbe12613d87aaf958df39e932",
+        "sha256" : "50d038b137a355577bae36c43b8d17603457469f04a745901c47405a16c42121",
         "size" : 315392,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-23_B_text_ecb89ae9.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-23_B_text_50d038b1.sqlite"
       }
     },
     {
@@ -25108,9 +25095,9 @@
       "phase" : "inEffect",
       "size" : 849049,
       "text" : {
-        "sha256" : "af6cda6af9b419e1b45bb6395201d21b3715bfb68035dad5aa2bab920d9bad52",
-        "size" : 913408,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-29_B_text_af6cda6a.sqlite"
+        "sha256" : "fc122c4adc4aaab6ce2cb3181b002d72a4c72316eb7e09d9cea8fd83333da860",
+        "size" : 901120,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-29_B_text_fc122c4a.sqlite"
       }
     },
     {
@@ -25133,9 +25120,9 @@
       "phase" : "inEffect",
       "size" : 2973547,
       "text" : {
-        "sha256" : "b15a4368a2f1e7de9c05fed374ff63aa437bfdb1104f5372b6fa883dc2c2f1df",
+        "sha256" : "82273ad720ee46938589f66846d71a2dc104af0684267440abf05c27f9d7b1c7",
         "size" : 671744,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-3_B_text_b15a4368.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-3_B_text_82273ad7.sqlite"
       }
     },
     {
@@ -25158,9 +25145,9 @@
       "phase" : "inEffect",
       "size" : 475428,
       "text" : {
-        "sha256" : "08413665f8721ff6ed25a12e2b5c238db6a5c9a9069248d824b04c3066d92bfe",
-        "size" : 622592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-30_B_text_08413665.sqlite"
+        "sha256" : "c515dbfd30d4ae00dada1500b4dddc408e2c66c11798b047e4e87bbf02e5e5b0",
+        "size" : 626688,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-30_B_text_c515dbfd.sqlite"
       }
     },
     {
@@ -25183,9 +25170,9 @@
       "phase" : "inEffect",
       "size" : 643267,
       "text" : {
-        "sha256" : "1704ce5af421d002990005a2124c88c4db1ad810c20a4a73485207c04b717d33",
+        "sha256" : "c629963c2471f319eece398b1d42accd4bf3fbce9ee5aa421176ac7d6df63695",
         "size" : 708608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-31_B_text_1704ce5a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-31_B_text_c629963c.sqlite"
       }
     },
     {
@@ -25208,9 +25195,9 @@
       "phase" : "inEffect",
       "size" : 1052924,
       "text" : {
-        "sha256" : "33ce0eb5ef99b6f992f4838b8018457a791a30e0ce0f4981054f3fa017583a06",
-        "size" : 499712,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-32_A_text_33ce0eb5.sqlite"
+        "sha256" : "584fa52668326b36ed140126102f393a300b5ce50b76bb523a649998d1c0fb5f",
+        "size" : 507904,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-32_A_text_584fa526.sqlite"
       }
     },
     {
@@ -25233,9 +25220,9 @@
       "phase" : "inEffect",
       "size" : 452253,
       "text" : {
-        "sha256" : "d93045ac65c92639aa3647365d7153dd97c9635e793ba3b3e88e7f6d908013bf",
+        "sha256" : "ba3162f3946bbca8766c89427b4f2ec1fbd6271889aeeb5345359718a117081f",
         "size" : 430080,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-7_C_text_d93045ac.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-7_C_text_ba3162f3.sqlite"
       }
     },
     {
@@ -25258,9 +25245,9 @@
       "phase" : "inEffect",
       "size" : 568910,
       "text" : {
-        "sha256" : "dd20f74dabcae6612c793bb8610fb91b3cb3b25ca35f9e9a8b24ddf7babac576",
-        "size" : 471040,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-8_C_text_dd20f74d.sqlite"
+        "sha256" : "1b4b025c8bc18ea5f2f36b174a97c6d60f1e08751f52f4e786b5984514e0a815",
+        "size" : 466944,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-8_C_text_1b4b025c.sqlite"
       }
     },
     {
@@ -25283,9 +25270,9 @@
       "phase" : "inEffect",
       "size" : 564377,
       "text" : {
-        "sha256" : "ee06bf374b431e874779bf5beb76a05b8405c57a12e5d88c30528351119c595d",
-        "size" : 380928,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-9_E_text_ee06bf37.sqlite"
+        "sha256" : "6a5c60a9974aaee7c8a6ac5829fcd8144d534959522b865d7b860da26efdbc50",
+        "size" : 385024,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-8081-9_E_text_6a5c60a9.sqlite"
       }
     },
     {
@@ -25308,9 +25295,9 @@
       "phase" : "inEffect",
       "size" : 8667185,
       "text" : {
-        "sha256" : "3cd702321e39ef47006522fae02e60162fe028818a910b48750e5d58438c6ae5",
-        "size" : 241664,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-10_B_text_3cd70232.sqlite"
+        "sha256" : "595fc3b1ace414bba33312ea6387a52e4ead71a13b48d6bcb15da1c0aa42ec8e",
+        "size" : 237568,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-10_B_text_595fc3b1.sqlite"
       }
     },
     {
@@ -25333,9 +25320,9 @@
       "phase" : "inEffect",
       "size" : 896396,
       "text" : {
-        "sha256" : "4dec8560cdd6899f38a5a1bed1e5f9678ab2da78513db53a0b253742b90fe32e",
+        "sha256" : "06049b2fd40224f3be8eef582f3417343747d13e4285baeaebbb39b0fbd8a224",
         "size" : 708608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-11_A_text_4dec8560.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-11_A_text_06049b2f.sqlite"
       }
     },
     {
@@ -25358,9 +25345,9 @@
       "phase" : "inEffect",
       "size" : 174115,
       "text" : {
-        "sha256" : "8f88bcb7c1e531ed68a3fd2f7edd6d610ac3e02aa9439ad8b780c2335f884f8f",
-        "size" : 167936,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-12_noed_text_8f88bcb7.sqlite"
+        "sha256" : "f02652a5848de54eca99b648267e9260f1abd73204e862d0189b84dc0ae25bcb",
+        "size" : 155648,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-12_noed_text_f02652a5.sqlite"
       }
     },
     {
@@ -25383,9 +25370,9 @@
       "phase" : "inEffect",
       "size" : 809201,
       "text" : {
-        "sha256" : "f8418a3aabef6e6569ad2d8e634a1f139ee52e744865798c89768da1e4eb19a2",
-        "size" : 651264,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-13_noed_text_f8418a3a.sqlite"
+        "sha256" : "fca48e0c849dd7503fd31450acb0a6c0dff9e0402016ccfdb962c281250f3eab",
+        "size" : 659456,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-13_noed_text_fca48e0c.sqlite"
       }
     },
     {
@@ -25408,9 +25395,9 @@
       "phase" : "inEffect",
       "size" : 498170,
       "text" : {
-        "sha256" : "78baae4dedec85f07b36953608f5c68832e395dbabdc19a2964cf1f131e2fd7e",
+        "sha256" : "7f6e18781577d8f9c3c7d429953fabe85117302e598695180e8cd412c627dab4",
         "size" : 319488,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-14_noed_text_78baae4d.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-14_noed_text_7f6e1878.sqlite"
       }
     },
     {
@@ -25433,9 +25420,9 @@
       "phase" : "inEffect",
       "size" : 723441,
       "text" : {
-        "sha256" : "12cb421473809be53eb5df1b1e7374e730fbf7e68f0181eddd97482bf2d7d4a8",
+        "sha256" : "a1d9c1bd0953701bd4d3e19bcc3d9e147cb62c17ae87fb8fcfbe2c5076ce01ac",
         "size" : 561152,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-15_noed_text_12cb4214.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-15_noed_text_a1d9c1bd.sqlite"
       }
     },
     {
@@ -25458,9 +25445,9 @@
       "phase" : "inEffect",
       "size" : 728974,
       "text" : {
-        "sha256" : "351260d4dc664a631810d0b59948156ecb85146d8dbcc1e9d0f7e1954b6cae27",
+        "sha256" : "e0e18f5a4434d7cfb01719a8d341728c5b17ea0dc997bf30d22b04d4e46a4238",
         "size" : 577536,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-16_noed_text_351260d4.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-16_noed_text_e0e18f5a.sqlite"
       }
     },
     {
@@ -25483,9 +25470,9 @@
       "phase" : "inEffect",
       "size" : 756059,
       "text" : {
-        "sha256" : "27aeaeffd884e8d2836490cc33090fa66ae90f672baebeae89ca8ca1b46236a0",
-        "size" : 622592,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-17_noed_text_27aeaeff.sqlite"
+        "sha256" : "e9c7596ee537d9e2f5a5e1f740637812c57b3fc15f43a217337ddecc28f3d4a8",
+        "size" : 626688,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-17_noed_text_e9c7596e.sqlite"
       }
     },
     {
@@ -25508,9 +25495,9 @@
       "phase" : "inEffect",
       "size" : 791899,
       "text" : {
-        "sha256" : "002917876d8e9b9d117a1e0366f9fa2920111891691bfc767f16b9516b11826b",
-        "size" : 626688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-2_noed_text_00291787.sqlite"
+        "sha256" : "cbec22965619308068456c75a499b9508bf0a1e1c762c7a2b9706d3ff1575df8",
+        "size" : 630784,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-2_noed_text_cbec2296.sqlite"
       }
     },
     {
@@ -25533,9 +25520,9 @@
       "phase" : "inEffect",
       "size" : 1101684,
       "text" : {
-        "sha256" : "4bb217dcc188ddc0043db1bdf6d2361425ab6cc16f3e8df93f06be9e9804e54a",
-        "size" : 942080,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-25_noed_text_4bb217dc.sqlite"
+        "sha256" : "0570f1c7da21256713349769c82994a12fe18d66a1f1af74485a6ccf32b4d867",
+        "size" : 946176,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-25_noed_text_0570f1c7.sqlite"
       }
     },
     {
@@ -25558,9 +25545,9 @@
       "phase" : "inEffect",
       "size" : 551695,
       "text" : {
-        "sha256" : "b302e6a343a970ca52f6baf014b7ced2b4094dcc936500083efea6039627246f",
+        "sha256" : "392949c4d708c070c02ff221c027acb0a1282cfc44aeecc6dabbf6b050e9e015",
         "size" : 557056,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-26_noed_text_b302e6a3.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-26_noed_text_392949c4.sqlite"
       }
     },
     {
@@ -25583,9 +25570,9 @@
       "phase" : "inEffect",
       "size" : 945378,
       "text" : {
-        "sha256" : "d23500ea48ee5cc0ca2956e1f594309f24c7dceebaa84cb7ba167f3a142a56ef",
-        "size" : 806912,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-27_noed_text_d23500ea.sqlite"
+        "sha256" : "c1eeb091d37e10972b79c5d740524949deb725d7e550acc8824b92553b181fda",
+        "size" : 798720,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-27_noed_text_c1eeb091.sqlite"
       }
     },
     {
@@ -25608,9 +25595,9 @@
       "phase" : "inEffect",
       "size" : 645227,
       "text" : {
-        "sha256" : "59102dcbc8655b4f78b0cfd00efaa7617298c179ef9e29715978900fe012a25a",
-        "size" : 479232,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-28_noed_text_59102dcb.sqlite"
+        "sha256" : "6886996885150fd5bccbe602a08bf81d041a37627958baa46bfca6dc26827ade",
+        "size" : 475136,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-28_noed_text_68869968.sqlite"
       }
     },
     {
@@ -25633,9 +25620,9 @@
       "phase" : "inEffect",
       "size" : 858932,
       "text" : {
-        "sha256" : "216df1e5d8c0e9fe1cb85dc5b686c9d9dbfb77a0eb4a54122030e944a51cdeef",
-        "size" : 712704,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-29_noed_text_216df1e5.sqlite"
+        "sha256" : "1fe9fcc4b9bc221fa1b9c085a60579b3e65618799bf18bacbfbc9391f790c7cc",
+        "size" : 708608,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-29_noed_text_1fe9fcc4.sqlite"
       }
     },
     {
@@ -25658,9 +25645,9 @@
       "phase" : "inEffect",
       "size" : 504996,
       "text" : {
-        "sha256" : "13b60b188b85e271339a8a5a29627c25ad44b92833a2985aa9352e45d2820423",
+        "sha256" : "7817d8efa9152e4cc891d79ad6df069203c8d0cd9da6d99092339120ce3d6fee",
         "size" : 327680,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-3_noed_text_13b60b18.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-3_noed_text_7817d8ef.sqlite"
       }
     },
     {
@@ -25683,9 +25670,9 @@
       "phase" : "inEffect",
       "size" : 620717,
       "text" : {
-        "sha256" : "35b7ca3ae71415cca77a12e3b9e2cdb6df48ef81a8ce1aa52e7ae6b54f51701a",
+        "sha256" : "bff5487c92026e9c565258fd6cac774dab57e594d0daab11f69e79f0bb9d6a77",
         "size" : 692224,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-31_B_text_35b7ca3a.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-31_B_text_bff5487c.sqlite"
       }
     },
     {
@@ -25708,9 +25695,9 @@
       "phase" : "inEffect",
       "size" : 716798,
       "text" : {
-        "sha256" : "734cb09d832859cfa82bc890a0030e279ecd87a84bccb4158497cab97b21337f",
-        "size" : 712704,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-6_C_text_734cb09d.sqlite"
+        "sha256" : "e35639162d65578e9c4891d37cf6834b0d3268b19d90925364e3621b528c80eb",
+        "size" : 708608,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-6_C_text_e3563916.sqlite"
       }
     },
     {
@@ -25733,9 +25720,9 @@
       "phase" : "inEffect",
       "size" : 982710,
       "text" : {
-        "sha256" : "39ff1f38a462700b7dc4856c2559c6df660a2353accc0284e4d7e93308568fda",
+        "sha256" : "cf04b6c8cfe4aa97deca83dca43f511cdb005305bcca988403fff4cbcc3caa7a",
         "size" : 708608,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-7_B_text_39ff1f38.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-7_B_text_cf04b6c8.sqlite"
       }
     },
     {
@@ -25758,9 +25745,9 @@
       "phase" : "inEffect",
       "size" : 549526,
       "text" : {
-        "sha256" : "a6f99d919e73bffd7b03871c6694ad403a40af48f895b41afd6c372399723728",
+        "sha256" : "1c833777af8d700c3b638f2559521c2cffc22ce596f679d73c92d5917b611592",
         "size" : 344064,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-8_C_text_a6f99d91.sqlite"
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/acs/acs.faa-s-acs-8_C_text_1c833777.sqlite"
       }
     },
     {
@@ -25787,7 +25774,7 @@
       "attachments" : [
 
       ],
-      "date" : "2026-01-01T07:00:00Z",
+      "date" : "2026-01-01T00:00:00Z",
       "documentID" : "cfr.title14.vol1",
       "edition" : "2026",
       "files" : [
@@ -25807,7 +25794,7 @@
       "attachments" : [
 
       ],
-      "date" : "2026-01-01T07:00:00Z",
+      "date" : "2026-01-01T00:00:00Z",
       "documentID" : "cfr.title14.vol2",
       "edition" : "2026",
       "files" : [
@@ -25827,7 +25814,7 @@
       "attachments" : [
 
       ],
-      "date" : "2026-01-01T07:00:00Z",
+      "date" : "2026-01-01T00:00:00Z",
       "documentID" : "cfr.title14.vol3",
       "edition" : "2026",
       "files" : [
@@ -25847,7 +25834,7 @@
       "attachments" : [
 
       ],
-      "date" : "2026-01-01T07:00:00Z",
+      "date" : "2026-01-01T00:00:00Z",
       "documentID" : "cfr.title14.vol4",
       "edition" : "2026",
       "files" : [
@@ -25867,7 +25854,7 @@
       "attachments" : [
 
       ],
-      "date" : "2026-01-01T07:00:00Z",
+      "date" : "2026-01-01T00:00:00Z",
       "documentID" : "cfr.title14.vol5",
       "edition" : "2026",
       "files" : [
@@ -25911,9 +25898,9 @@
       "phase" : "inEffect",
       "size" : 14879984,
       "text" : {
-        "sha256" : "078e74ac7cae1d401beda1aa17fec32361e3cc81d1828eea02f4d143cd3c7f15",
-        "size" : 634880,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-1_B_text_078e74ac.sqlite"
+        "sha256" : "d855eccb6600e36fbefa7bab39d2d582364d8c65fed1a9e4be8a225ff9c8bf15",
+        "size" : 532480,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-1_B_text_d855eccb.sqlite"
       }
     },
     {
@@ -26050,9 +26037,9 @@
       "phase" : "inEffect",
       "size" : 50145737,
       "text" : {
-        "sha256" : "046934e4403d1252ed9a157d9ca8c25d0a9bf60c09075601f1f1538d43233324",
-        "size" : 1970176,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-11_B_text_046934e4.sqlite"
+        "sha256" : "a3d8996d31bbf73cf8f4057b2e879c12e4ed1b1616b75ab04c67550a65cbba50",
+        "size" : 1568768,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-11_B_text_a3d8996d.sqlite"
       }
     },
     {
@@ -26171,9 +26158,9 @@
       "phase" : "inEffect",
       "size" : 116479183,
       "text" : {
-        "sha256" : "d4b8bc60abf6813a484b14a0e9545135c10069c5992ba03f9faae054f9b67ff4",
-        "size" : 3317760,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-13_B_text_d4b8bc60.sqlite"
+        "sha256" : "56efbc4558a8c2f5de70b241f28e0a120aa0766b1cf3fa3c85a7f61780c75593",
+        "size" : 1384448,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-13_B_text_56efbc45.sqlite"
       }
     },
     {
@@ -26270,9 +26257,9 @@
       "phase" : "inEffect",
       "size" : 33634409,
       "text" : {
-        "sha256" : "10507ae07c51a21ca02ee05a2374a9ac0b96d7c2c17d7a3ebb432be7dcccc42d",
-        "size" : 1912832,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-17_A_text_10507ae0.sqlite"
+        "sha256" : "56fe5056089bb89d0d53313c9b306f766d44be75ba1c6c4c47c406b264adaf27",
+        "size" : 1712128,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-17_A_text_56fe5056.sqlite"
       }
     },
     {
@@ -26295,9 +26282,9 @@
       "phase" : "inEffect",
       "size" : 15472904,
       "text" : {
-        "sha256" : "33d58ff89a471545d1ca76e3fe6498274619b1e23c1a084d31a086f5593971af",
-        "size" : 520192,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-19_A_text_33d58ff8.sqlite"
+        "sha256" : "6d51afd490125b90b21ecd90a24216b4a7af1171b4c81c87e7d1c15d360119da",
+        "size" : 536576,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-19_A_text_6d51afd4.sqlite"
       }
     },
     {
@@ -26320,9 +26307,9 @@
       "phase" : "inEffect",
       "size" : 15344860,
       "text" : {
-        "sha256" : "b5df9c2eada6329c883f9adbbe3453a9ad300344ed887cf7bfc3ce6f999b7f57",
-        "size" : 593920,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-2_A_text_b5df9c2e.sqlite"
+        "sha256" : "af231cec461a34f4feca2a30cb7053348dc111b187690ff406f63d6019510672",
+        "size" : 495616,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-2_A_text_af231cec.sqlite"
       }
     },
     {
@@ -26365,9 +26352,9 @@
       "phase" : "inEffect",
       "size" : 179110571,
       "text" : {
-        "sha256" : "a6c1836096635a8a7db0048feba6b6be1499082e2725138844f4010bc4596168",
-        "size" : 1466368,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-21_B_text_a6c18360.sqlite"
+        "sha256" : "787dc99f60d3ff7a4a50766762753b178771fecf9ae0ad04df41aa22abd034a7",
+        "size" : 1355776,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-21_B_text_787dc99f.sqlite"
       }
     },
     {
@@ -26406,7 +26393,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 98381864
+      "size" : 98381864,
+      "text" : {
+        "sha256" : "46f7ab9c531e4994d408b226f9c52b6e94878796606246a48803b4dba6abdd43",
+        "size" : 483328,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-23_noed_text_46f7ab9c.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -26436,9 +26428,9 @@
       "phase" : "inEffect",
       "size" : 77598564,
       "text" : {
-        "sha256" : "b48af60f3bd2f6cbc508d6b1c324e334c4bb092bb4524dccf971d680b9f5ddf3",
-        "size" : 4026368,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-25_C_text_b48af60f.sqlite"
+        "sha256" : "c8c18569167b0feb3ac7adcba670582fb704f664aa3f27a537ebffb60c1f55a8",
+        "size" : 3481600,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-25_C_text_c8c18569.sqlite"
       }
     },
     {
@@ -26459,7 +26451,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 18515580
+      "size" : 18515580,
+      "text" : {
+        "sha256" : "f0735f9a2e61f503ea163bcf805108a1390a7a90b2f7e21ad176eb698db332c1",
+        "size" : 1961984,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-28_B_text_f0735f9a.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -26489,9 +26486,9 @@
       "phase" : "inEffect",
       "size" : 63695957,
       "text" : {
-        "sha256" : "af7c5980bf524faca79f51a75d3e336bfdffd6ad8e17811b259585447bfeb7dc",
-        "size" : 991232,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-29_noed_text_af7c5980.sqlite"
+        "sha256" : "fcaf28452a497156a7daeafac3198a93c8e56cf1d2c0efb4430ba757119e4cba",
+        "size" : 921600,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-29_noed_text_fcaf2845.sqlite"
       }
     },
     {
@@ -26520,7 +26517,12 @@
         }
       ],
       "phase" : "inEffect",
-      "size" : 273248888
+      "size" : 273248888,
+      "text" : {
+        "sha256" : "743f790ecf1a9f2e8bf0b1b462e07ad3c35d7e92776cd151e9686c0f6ebdb5f7",
+        "size" : 2248704,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-3_C_text_743f790e.sqlite"
+      }
     },
     {
       "attachments" : [
@@ -26610,9 +26612,9 @@
       "phase" : "inEffect",
       "size" : 67464992,
       "text" : {
-        "sha256" : "60360b9f065433a75bb2023853cb8fb4c16aace7c9277c9151ef9b0bf7429d25",
-        "size" : 1683456,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-5_noed_text_60360b9f.sqlite"
+        "sha256" : "15aff0726e3ed29097602842e3256259ea163fb09bd0694676181cdeec7d379b",
+        "size" : 1495040,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-5_noed_text_15aff072.sqlite"
       }
     },
     {
@@ -26635,14 +26637,24 @@
       "phase" : "inEffect",
       "size" : 145105853,
       "text" : {
-        "sha256" : "dbe551a3f2493d18ba856c15b1a8db67e49d88177598c869485da88313a81414",
-        "size" : 1650688,
-        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-9_B_text_dbe551a3.sqlite"
+        "sha256" : "dbf628a83525c43191d03ec52673802cc8f5d763eab721405c82240465981880",
+        "size" : 1531904,
+        "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/handbooks/hb.faa-h-8083-9_B_text_dbf628a8.sqlite"
       }
     }
   ],
   "formatVersion" : 1,
   "retired" : [
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.150_5370-10_H_1_5b573a09.pdf",
+      "release" : "ac-1"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.150_5370-10_H_2_c215a7d4.pdf",
+      "release" : "ac-1"
+    },
     {
       "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.20-68_B_1_d28c85d2.pdf",
@@ -26684,9 +26696,749 @@
       "release" : "ac-2"
     },
     {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-1.1_C_text_bb9e6bdc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-34_B_text_d479ed96.sqlite",
+      "release" : "ac-2"
+    },
+    {
       "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "ac.00-41_B_text_6bf4cc55.sqlite",
       "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-41_B_text_c3b3ad0e.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-44_II_text_f8397687.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-46_F_text_e46d149a.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-56_B_text_41429019.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-58_C_text_4da548ca.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-60_B_text_4f6937fb.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-61_noed_text_a38ab4f2.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-63_B_text_feb4ad30.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-64_noed_text_035fdbbe.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-65_A_text_c3a4b2d0.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-66_noed_text_610b7626.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-68_noed_text_49aa7df4.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-69_noed_text_b7285046.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-70_noed_text_e083db03.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-71_noed_text_bc926239.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-72_noed_text_855f89b0.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.00-74_noed_text_ddb44991.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.105-2_E_text_369a4213.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.107-2_A_text_77f9ea57.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.194-1_noed_text_6ee77adc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.194-2_noed_text_e82d4962.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.60-28_B_text_648d9631.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-107_B_text_ea988279.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-134_noed_text_ac68bf7c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-135_A_text_04d0deaa.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-136_B_text_74d4f00b.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-137_B_text_5fb6f5fc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-138_A_text_9cf7d6dc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-139_noed_text_c3ff51d8.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-140_A_text_7d0dab3f.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-141_noed_text_aab87263.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-142_noed_text_c9aaf7d2.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-143_noed_text_30fb7539.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-144_noed_text_1531f3f7.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-145_noed_text_49aa05e6.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-146_noed_text_a8093fc3.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-65_K_text_798f854e.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-67_C_text_2d4e8fbf.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-83_K_text_222a0206.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-91_K_text_3b5652b5.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.61-98_E_text_2760259c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.68-1_A_text_131ac0f3.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.70-1_B_text_163d12bf.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.70-2_B_text_215ae52c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.70_7460-1_N_text_5c619601.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.89-1_noed_text_9c102c98.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.89-3_noed_text_83cc8ab8.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-100_A_text_e210266f.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-101_A_text_6cc55ace.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-102_A_text_75d8251c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-105_A_text_725dafd1.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-106_B_text_99bfd310.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-107_noed_text_185ade94.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-108_noed_text_4d2febfc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-109_A_text_6a975fde.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-110_C_text_fb92416a.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-113_C_text_b8130184.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-114_C_text_d5bb32cd.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-115_noed_text_f8d48890.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-116_noed_text_0c50378f.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-120_noed_text_e71afb8a.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-23_H_text_3d2803a1.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-48_E_text_f5a593b2.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-66_C_text_89357a92.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-80_C_text_753b8965.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-89_C_text_f7bfff21.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-93_B_text_2e4f8ed7.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-96_A_text_5b72f9a7.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.90-99_noed_text_2321a154.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-26_A_text_26ecc043.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-32_B_text_3d5c068e.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-37_B_text_a7f3300b.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-44_A_text_1cb1d644.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-55_A_text_7c5a5299.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-56_B_text_d1057d7c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-57_D_text_5ebed62c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-59_A_text_324d1b62.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-63_D_text_73e217bc.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-67_A_text_6dc494b4.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-69_A_text_cab8f04a.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-70_D_text_e5d0e62b.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-72_noed_text_77337b78.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-73_B_text_78989e89.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-74_B_text_e62cd963.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-75_noed_text_bb159ee8.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-76_A_text_723d5d1f.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-77_noed_text_f3550a48.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-78_A_text_108d9c26.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-79_B_text_84e2be59.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-80_noed_text_2985463c.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-81_noed_text_a28ebe59.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-82_A_text_0c1a8437.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-84_noed_text_34f9b466.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-85_B_text_97e23389.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-87_noed_text_3895ae80.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-88_noed_text_48728988.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-89_noed_text_0e7fd633.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-90_noed_text_fefd6425.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-91_noed_text_0cee7d4a.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-92_noed_text_7d54e577.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91-94_noed_text_3be87127.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.91.21-1_D_text_82e17892.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "ac.99-1_E_text_dfbde05d.sqlite",
+      "release" : "ac-2"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-15_B_text_7a733bbd.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-16_C_text_05a2eef7.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-17_A_text_46eaf0c2.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-18_A_text_dc937b05.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-20_A_text_ff8c4b87.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-22_A_text_b0717d9d.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-23_B_text_ecb89ae9.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-29_B_text_af6cda6a.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-30_B_text_08413665.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-31_B_text_1704ce5a.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-32_A_text_33ce0eb5.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-3_B_text_b15a4368.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-7_C_text_d93045ac.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-8_C_text_dd20f74d.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-8081-9_E_text_ee06bf37.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-10_B_text_3cd70232.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-11_A_text_4dec8560.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-12_noed_text_8f88bcb7.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-13_noed_text_f8418a3a.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-14_noed_text_78baae4d.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-15_noed_text_12cb4214.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-16_noed_text_351260d4.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-17_noed_text_27aeaeff.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-25_noed_text_4bb217dc.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-26_noed_text_b302e6a3.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-27_noed_text_d23500ea.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-28_noed_text_59102dcb.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-29_noed_text_216df1e5.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-2_noed_text_00291787.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-31_B_text_35b7ca3a.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-3_noed_text_13b60b18.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-6_C_text_734cb09d.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-7_B_text_39ff1f38.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "acs.faa-s-acs-8_C_text_a6f99d91.sqlite",
+      "release" : "acs"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-11_B_text_046934e4.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-13_B_text_d4b8bc60.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-17_A_text_10507ae0.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-19_A_text_33d58ff8.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-1_B_text_078e74ac.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-21_B_text_a6c18360.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-25_C_text_b48af60f.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-29_noed_text_af7c5980.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-2_A_text_b5df9c2e.sqlite",
+      "release" : "handbooks"
     },
     {
       "droppedAt" : "2026-12-18T07:25:30Z",
@@ -26697,13 +27449,23 @@
       "droppedAt" : "2026-12-18T07:25:30Z",
       "name" : "hb.faa-h-8083-3_C_text_9960a89c.sqlite",
       "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-5_noed_text_60360b9f.sqlite",
+      "release" : "handbooks"
+    },
+    {
+      "droppedAt" : "2026-12-27T01:03:03Z",
+      "name" : "hb.faa-h-8083-9_B_text_dbe551a3.sqlite",
+      "release" : "handbooks"
     }
   ],
   "sourcesReadAt" : {
-    "acList" : "2026-12-18T07:25:30Z",
-    "acs" : "2026-12-18T07:25:30Z",
-    "handbooks" : "2026-12-18T07:25:30Z",
-    "pts" : "2026-12-18T07:25:30Z"
+    "acList" : "2026-12-27T01:03:03Z",
+    "acs" : "2026-12-27T01:03:03Z",
+    "handbooks" : "2026-12-27T01:03:03Z",
+    "pts" : "2026-12-27T01:03:03Z"
   },
-  "textFormat" : 1
+  "textFormat" : 2
 }
