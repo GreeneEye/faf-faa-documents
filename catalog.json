@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-27T05:42:15Z",
+  "builtAt" : "2026-12-28T16:24:19Z",
   "documents" : [
     {
       "cancelled" : false,
@@ -7467,6 +7467,13 @@
       "infoURL" : "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook",
       "number" : "FAA-H-8083-9",
       "title" : "Aviation Instructor’s Handbook"
+    },
+    {
+      "cancelled" : false,
+      "collection" : "aim",
+      "id" : "aim.full",
+      "number" : "AIM",
+      "title" : "Aeronautical Information Manual — full PDF (FAA)"
     },
     {
       "cancelled" : false,
@@ -25759,21 +25766,21 @@
       "attachments" : [
 
       ],
-      "date" : "2026-07-09T06:00:00Z",
+      "date" : "2026-12-24T00:00:00Z",
       "documentID" : "aim.full",
       "edition" : "",
       "files" : [
-        "https://www.faa.gov/air_traffic/publications/media/aim_basic_w_chg1_chg2_and_chg3_dtd_7_9_26_notice_to_airmen.pdf"
+        "https://www.faa.gov/air_traffic/publications/media/AIM_Basic_dtd_12-24-26_Final.pdf"
       ],
       "mirror" : [
         {
-          "sha256" : "87a4823e9d4298f9791510ebb37c39e63fa211165c7d2894e9d1cfc03143a6e9",
-          "size" : 40824857,
-          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/aim.full_noed_1_87a4823e.pdf"
+          "sha256" : "6cab646efa7313fde49c590da1e5a57fa95f94e4f399fd33bf986d2726b8cb0b",
+          "size" : 128708008,
+          "url" : "https://github.com/GreeneEye/faf-faa-documents/releases/download/full-documents/aim.full_noed_1_6cab646e.pdf"
         }
       ],
       "phase" : "inEffect",
-      "size" : 40824857
+      "size" : 128708008
     },
     {
       "attachments" : [
@@ -28796,6 +28803,11 @@
       "release" : "acs"
     },
     {
+      "droppedAt" : "2026-12-28T16:24:19Z",
+      "name" : "aim.full_noed_1_87a4823e.pdf",
+      "release" : "full-documents"
+    },
+    {
       "droppedAt" : "2026-12-27T01:03:03Z",
       "name" : "hb.faa-h-8083-11_B_text_046934e4.sqlite",
       "release" : "handbooks"
@@ -29002,10 +29014,10 @@
     }
   ],
   "sourcesReadAt" : {
-    "acList" : "2026-12-27T05:42:15Z",
-    "acs" : "2026-12-27T05:42:15Z",
-    "handbooks" : "2026-12-27T05:42:15Z",
-    "pts" : "2026-12-27T05:42:15Z"
+    "acList" : "2026-12-28T16:24:19Z",
+    "acs" : "2026-12-28T16:24:19Z",
+    "handbooks" : "2026-12-28T16:24:19Z",
+    "pts" : "2026-12-28T16:24:19Z"
   },
   "textFormat" : 4
 }
